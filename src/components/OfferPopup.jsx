@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 
-const OFFER_IMAGE_URL = "https://medicalglobalacademy.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-4.29.43-PM.jpeg";
+const OFFER_IMAGE_URL = "https://medicalglobalacademy.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-2.11.39-PM.jpeg";
 
 // Offer ka asli end date/time (IST)
-const OFFER_END = new Date("2026-11-08T23:59:59+05:30");
+const OFFER_END = new Date("2026-12-25T23:59:59+05:30");
 
 const getTimeLeft = () => {
   const diff = Math.max(0, OFFER_END.getTime() - Date.now());
@@ -153,8 +153,8 @@ export default function OfferPopup({ onSubmitForm }) {
           </label>
 
           <label style={labelStyle}>
-            Kis course mein interest hai?
-            <input name="course" value={form.course} onChange={handleChange} style={inputStyle} placeholder="Course ka naam (optional)" />
+            
+            <input name="course" value={form.course} onChange={handleChange} style={inputStyle} placeholder="Cours" />
           </label>
 
           {errors.general && <span style={errorStyle}>{errors.general}</span>}
@@ -168,7 +168,7 @@ export default function OfferPopup({ onSubmitForm }) {
             onClick={() => setShowForm(false)}
             style={{ background: "none", border: "none", color: "#64748b", marginTop: "10px", cursor: "pointer", width: "100%", fontSize: "14px" }}
           >
-            ← Wapas jayein
+            ← Return
           </button>
         </form>
       )}
