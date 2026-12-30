@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
-import { fetchCourses, fetchFaculty, typeLabel } from "../lib/api";
+import { Link } from "react-router-dom";
+import { fetchCourses, fetchFaculty, fetchPosts, typeLabel } from "../lib/api";
 import { useLoad, Status, Card, Person } from "../components/ui";
 // SCHEMA: homepage WebPage schema
 import { useHomeSchema } from "../seo/useMgaSchema";
@@ -27,10 +27,31 @@ const STEPS = [
   ["Get certified", "Receive your certificate on completion."],
 ];
 
+const QUESTIONS = [
+  ["What is the eligibility criteria for these programs?", "Most certificate and PG diploma programs require an MBBS degree with valid registration. Fellowships generally expect MBBS, MD, MS or DNB — the exact requirement is listed on each program's detail page."],
+  ["How are the programs delivered?", "Programs combine self-paced online modules with live faculty-led sessions. Fellowships and diplomas add a hospital-based clinical training component in the later months."],
+  ["How do I enroll in a program?", "Open any program page and use the Enquire Now button — our admissions team will reach out with the fee structure, intake dates, and next steps."],
+  ["Is the certification recognised?", "Yes. Certificates are ACTD and CPD-aligned and issued on successful completion of the assessments and, where applicable, the clinical training component."],
+  ["Can I enroll in more than one program at a time?", "Yes, you can enrol in multiple programs and access each of them at your own pace, provided the schedules don't clinically overlap."],
+];
+
+const CERTIFICATE =
+  "https://medicalglobalacademy.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-10.55.46-AM.jpeg";
+
+// WordPress HTML (&#8217; , <p> waghairah) ko plain text banata hai
+const toText = (html = "") =>
+  new DOMParser().parseFromString(html, "text/html").body.textContent.trim();
+
+const formatDate = (d) =>
+  new Date(d).toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  });
+
 export default function Home() {
-  const s = useLoad(fetchCourses), f = useLoad(fetchFaculty);
-  const nav = useNavigate();
-  const [q, setQ] = useState(""), [t, setT] = useState("");
+  const s = useLoad(fetchCourses), f = useLoad(fetchFaculty), b = useLoad(fetchPosts);
+  const [openFaq, setOpenFaq] = useState(0);
 
   // 👇 Canonical & SEO Tags Add Kiye 👇
   useCanonical({
@@ -70,54 +91,44 @@ export default function Home() {
                 gap: "16px 24px",
                 marginTop: "40px",
                 paddingTop: "30px",
-                borderTop: "1px solid rgba(255,255,255,0.15)",
-                color: "#fff",
+                borderTop: "1px solid rgba(128,128,128,0.3)",
+                color: "inherit",
                 fontSize: "1.1rem",
               }}
             >
               <div>
                 <strong style={{ fontWeight: "700" }}>{totalCourses}+</strong>{" "}
-                <span style={{ color: "#cbd5e0" }}>active programs</span>
+                <span style={{ opacity: 0.8 }}>active programs</span>
               </div>
-              <span style={{ color: "rgba(255,255,255,0.3)" }}>•</span>
+              <span style={{ opacity: 0.35 }}>•</span>
               <div>
                 <strong style={{ fontWeight: "700" }}>{fellowshipCount}+</strong>{" "}
-                <span style={{ color: "#cbd5e0" }}>fellowships</span>
+                <span style={{ opacity: 0.8 }}>fellowships</span>
               </div>
-              <span style={{ color: "rgba(255,255,255,0.3)" }}>•</span>
+              <span style={{ opacity: 0.35 }}>•</span>
               <div>
                 <strong style={{ fontWeight: "700" }}>{certificateCount}+</strong>{" "}
-                <span style={{ color: "#cbd5e0" }}>certificates</span>
+                <span style={{ opacity: 0.8 }}>certificates</span>
               </div>
-              <span style={{ color: "rgba(255,255,255,0.3)" }}>•</span>
+              <span style={{ opacity: 0.35 }}>•</span>
               <div>
                 <strong style={{ fontWeight: "700" }}>{pgDiplomaCount}+</strong>{" "}
-                <span style={{ color: "#cbd5e0" }}>PG diplomas</span>
+                <span style={{ opacity: 0.8 }}>PG diplomas</span>
               </div>
             </div>
           </div>
 
-          <form
-            className="finder"
-            onSubmit={(e) => {
-              e.preventDefault();
-              nav(`/courses?type=${encodeURIComponent(t)}&q=${encodeURIComponent(q)}`);
+          <img
+            src={CERTIFICATE}
+            alt="Medical Global Academy sample certificate"
+            style={{
+              display: "block",
+              width: "100%",
+              height: "auto",
+              borderRadius: "14px",
+              boxShadow: "0 24px 60px rgba(0,0,0,0.25)",
             }}
-          >
-            <h2>Find your program</h2>
-            <label>
-              Level
-              <select value={t} onChange={(e) => setT(e.target.value)}>
-                <option value="">All levels</option>
-                {LEVELS.map(([x]) => <option key={x} value={x}>{typeLabel(x)}</option>)}
-              </select>
-            </label>
-            <label>
-              Specialty
-              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="e.g. Cardiology, Radiology" />
-            </label>
-            <button className="btn full">Show programs</button>
-          </form>
+          />
         </div>
       </section>
 
@@ -144,7 +155,7 @@ export default function Home() {
               style={{
                 position: "relative",
                 overflow: "hidden",
-                backgroundColor: "#11223f",
+                backgroundColor: "#0c5d5e",
                 minHeight: "220px",
                 display: "flex",
                 flexDirection: "column",
@@ -174,7 +185,7 @@ export default function Home() {
                 <div style={{
                   position: "absolute",
                   inset: 0,
-                  background: "linear-gradient(to right, rgba(10, 20, 40, 0.8), rgba(10, 20, 40, 0.5), rgba(10, 20, 40, 0.8))",
+                  background: "linear-gradient(to right, rgba(6, 58, 60, 0.8), rgba(6, 58, 60, 0.5), rgba(6, 58, 60, 0.8))",
                   pointerEvents: "none"
                 }} />
               </div>
@@ -186,7 +197,7 @@ export default function Home() {
                 <b style={{ display: "block", textShadow: "0px 2px 4px rgba(0,0,0,0.9)" }}>
                   {typeLabel(x)}
                 </b>
-                <span style={{ display: "block", color: "#fbbf24", textShadow: "0px 2px 4px rgba(0,0,0,0.9)" }}>
+                <span style={{ display: "block", color: "#f0d488", textShadow: "0px 2px 4px rgba(0,0,0,0.9)" }}>
                   {d}
                 </span>
                 <p style={{ textShadow: "0px 2px 4px rgba(0,0,0,0.9)" }}>
@@ -242,6 +253,80 @@ export default function Home() {
             {f.data?.slice(0, 8).map((p) => <Person key={p.id} p={p} />)}
           </div>
         </Status>
+      </section>
+
+      {/* ── BLOG SECTION ── */}
+      <section className="wrap sec">
+        <div className="sh">
+          <div className="sec-top"><h2 className="h2">Latest from our blog</h2></div>
+          <Link to="/blog">View all articles</Link>
+        </div>
+        <Status s={b}>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
+              gap: "24px",
+            }}
+          >
+            {b.data?.slice(0, 3).map((post) => {
+              const image = post._embedded?.["wp:featuredmedia"]?.[0]?.source_url;
+              const excerpt = toText(post.excerpt?.rendered);
+
+              return (
+                <Link
+                  key={post.id}
+                  to={`/blog/${post.slug}`}
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    border: "1px solid var(--line)",
+                    borderRadius: "12px",
+                    overflow: "hidden",
+                    background: "#fff",
+                    color: "var(--ink)",
+                    textDecoration: "none",
+                  }}
+                >
+                  {image && (
+                    <img
+                      src={image}
+                      alt=""
+                      loading="lazy"
+                      style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }}
+                    />
+                  )}
+                  <div style={{ padding: "18px" }}>
+                    <time dateTime={post.date} style={{ fontSize: "0.85rem", color: "var(--mut)" }}>
+                      {formatDate(post.date)}
+                    </time>
+                    <h3 style={{ margin: "8px 0", fontSize: "1.1rem", lineHeight: 1.4 }}>
+                      {toText(post.title?.rendered)}
+                    </h3>
+                    <p style={{ margin: 0, color: "var(--mut)", fontSize: "0.95rem" }}>
+                      {excerpt.length > 120 ? `${excerpt.slice(0, 120).trim()}…` : excerpt}
+                    </p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </Status>
+      </section>
+
+      <section className="wrap sec">
+        <div className="faq" style={{ margin: "0 auto" }}>
+          <h2 className="h2">Frequently asked questions</h2>
+          {QUESTIONS.map(([question, answer], i) => (
+            <div className="fq" key={question}>
+              <button type="button" aria-expanded={openFaq === i} onClick={() => setOpenFaq(openFaq === i ? -1 : i)}>
+                <span>{question}</span>
+                <span aria-hidden="true">{openFaq === i ? "−" : "+"}</span>
+              </button>
+              {openFaq === i && <p>{answer}</p>}
+            </div>
+          ))}
+        </div>
       </section>
     </>
   );

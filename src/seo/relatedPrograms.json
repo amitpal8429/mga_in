@@ -1,0 +1,5542 @@
+{
+  "fellowship-in-diabetes-mellitus": [
+    {
+      "title": "Fellowship in diabetology",
+      "slug": "fellowship-in-diabetology"
+    },
+    {
+      "title": "Fellowship in gestational diabetes management",
+      "slug": "fellowship-in-gestational-diabetes-management"
+    }
+  ],
+  "fellowship-in-abdominal-wall-reconstruction": [
+    {
+      "title": "Fellowship in laparoscopic hernia surgery",
+      "slug": "fellowship-in-laparoscopic-hernia-surgery"
+    },
+    {
+      "title": "Certificate in hernia",
+      "slug": "certificate-in-hernia"
+    }
+  ],
+  "fellowship-in-abnormal-uterine-bleeding": [
+    {
+      "title": "Certificate in obstetrics and gynecology",
+      "slug": "certificate-in-obstetrics-and-gynaecology"
+    },
+    {
+      "title": "Fellowship in menstrual disorders",
+      "slug": "fellowship-in-menstrual-disorder"
+    }
+  ],
+  "fellowship-in-acute-cardiac-care": [
+    {
+      "title": "Fellowship in cardiac intensive care",
+      "slug": "fellowship-in-cardiac-intensive-care"
+    },
+    {
+      "title": "Certificate in essential cardiology",
+      "slug": "certificate-in-essential-cardiology"
+    }
+  ],
+  "fellowship-in-addiction-medicine": [
+    {
+      "title": "PG Diploma in addiction medicine",
+      "slug": "pg-diploma-in-addiction-medicine"
+    },
+    {
+      "title": "Certificate in addiction medicine",
+      "slug": "certificate-in-addiction-medicine"
+    }
+  ],
+  "fellowship-in-adenomyosis-management": [
+    {
+      "title": "Fellowship in endometriosis management",
+      "slug": "fellowship-in-endometriosis-management"
+    },
+    {
+      "title": "Fellowship in uterine fibroid management",
+      "slug": "fellowship-in-uterine-fibroid-management"
+    }
+  ],
+  "fellowship-in-adolescent-and-young-adult-oncology": [
+    {
+      "title": "Fellowship in pediatric oncology",
+      "slug": "fellowship-in-pediatric-oncology"
+    },
+    {
+      "title": "Fellowship in oncology",
+      "slug": "fellowship-in-oncology"
+    }
+  ],
+  "fellowship-in-adolescent-gynaecological-endocrinology": [
+    {
+      "title": "Fellowship in puberty disorders",
+      "slug": "fellowship-in-puberty-disorders"
+    },
+    {
+      "title": "Fellowship in adolescent PCOS management",
+      "slug": "fellowship-in-adolescent-pcos-management"
+    }
+  ],
+  "fellowship-in-adolescent-menstrual-disorders": [
+    {
+      "title": "Fellowship in menstrual disorders",
+      "slug": "fellowship-in-menstrual-disorder"
+    },
+    {
+      "title": "Fellowship in pediatric adolescent and gynecology",
+      "slug": "fellowship-in-pediatric-adolescent-gynaecology"
+    }
+  ],
+  "fellowship-in-adolescent-pcos-management": [
+    {
+      "title": "Fellowship in PCOS management",
+      "slug": "fellowship-in-pcos-management"
+    },
+    {
+      "title": "Fellowship in adolescent gynaecological endocrinology",
+      "slug": "fellowship-in-adolescent-gynaecological-endocrinology"
+    }
+  ],
+  "fellowship-in-adolescent-reproductive-health": [
+    {
+      "title": "Fellowship in family planning",
+      "slug": "fellowship-in-family-planning"
+    },
+    {
+      "title": "Fellowship in pediatric adolescent and gynecology",
+      "slug": "fellowship-in-pediatric-adolescent-gynaecology"
+    }
+  ],
+  "fellowship-in-adult-congenital-heart-disease": [
+    {
+      "title": "Fellowship in congenital heart disease",
+      "slug": "fellowship-in-congenital-heart-disease"
+    },
+    {
+      "title": "Fellowship in structural heart disease",
+      "slug": "fellowship-in-structural-heart-disease"
+    }
+  ],
+  "fellowship-in-advanced-cardiology": [
+    {
+      "title": "Fellowship in autoimmune cardiovascular disease",
+      "slug": "fellowship-in-autoimmune-cardiovascular-diseases"
+    },
+    {
+      "title": "Fellowship in geriatric cardiology",
+      "slug": "fellowship-in-geriatric-cardiology"
+    }
+  ],
+  "fellowship-in-advanced-fetal-imaging": [
+    {
+      "title": "Certificate in advanced ultrasound in obstetrics and gynecology",
+      "slug": "certificate-in-advanced-ultrasound-in-obstetrics-and-gynecology"
+    },
+    {
+      "title": "Fellowship in fetal radiology",
+      "slug": "fellowship-in-fetal-radiology"
+    }
+  ],
+  "fellowship-in-advanced-heart-failure": [
+    {
+      "title": "Fellowship in heart failure management",
+      "slug": "fellowship-in-heart-failure-management"
+    },
+    {
+      "title": "Fellowship in cardiogenic shock management",
+      "slug": "fellowship-in-cardiogenic-shock-management"
+    }
+  ],
+  "fellowship-in-advanced-medical-oncology": [
+    {
+      "title": "Fellowship in systemic cancer therapy",
+      "slug": "fellowship-in-systemic-cancer-therapy"
+    },
+    {
+      "title": "Fellowship in clinical trials in oncology",
+      "slug": "fellowship-in-clinical-trials-in-oncology"
+    }
+  ],
+  "fellowship-in-advanced-radiation-oncology": [
+    {
+      "title": "Fellowship in intensity modulated radiation therapy",
+      "slug": "fellowship-in-intensity-modulated-radiation-therapy-imrt"
+    },
+    {
+      "title": "Fellowship in clinical radiation oncology",
+      "slug": "fellowship-in-clinical-radiation-oncology"
+    }
+  ],
+  "fellowship-in-advanced-ultrasound-in-obstetrics-gynaecology": [
+    {
+      "title": "Certificate in advanced ultrasound in obstetrics and gynecology",
+      "slug": "certificate-in-advanced-ultrasound-in-obstetrics-and-gynecology"
+    },
+    {
+      "title": "Fellowship in gynaecological ultrasound",
+      "slug": "fellowship-in-gynaecological-ultrasound"
+    }
+  ],
+  "fellowship-in-aesthetic-dentistry": [
+    {
+      "title": "PG Diploma in aesthetic dentistry",
+      "slug": "pg-diploma-in-aesthetic-dentistry"
+    },
+    {
+      "title": "Fellowship in aesthetic dentistry surgery",
+      "slug": "fellowship-in-aesthetic-dentistry-surgery"
+    }
+  ],
+  "fellowship-in-aesthetic-dentistry-surgery": [
+    {
+      "title": "Fellowship in aesthetic dentistry",
+      "slug": "fellowship-in-aesthetic-dentistry"
+    },
+    {
+      "title": "Fellowship in laser cosmetic dentistry",
+      "slug": "fellowship-in-laser-cosmetic-dentistry"
+    }
+  ],
+  "fellowship-in-aesthetic-dermatology": [
+    {
+      "title": "Fellowship in skin cancer medical oncology",
+      "slug": "fellowship-in-skin-cancer-medical-oncology"
+    },
+    {
+      "title": "Fellowship in trichology",
+      "slug": "fellowship-in-trichology"
+    }
+  ],
+  "fellowship-in-aesthetic-medicine": [
+    {
+      "title": "Fellowship in regenerative medicine",
+      "slug": "fellowship-in-regenerative-medicine"
+    },
+    {
+      "title": "PG Diploma in anti aging medicine",
+      "slug": "pg-diploma-in-anti-aging-medicine"
+    }
+  ],
+  "fellowship-in-ambulatory-cardiology": [
+    {
+      "title": "Fellowship in clinical cardiology",
+      "slug": "fellowship-in-clinical-cardiology"
+    },
+    {
+      "title": "Fellowship in non invasive cardiology",
+      "slug": "fellowship-in-non-invasive-cardiology"
+    }
+  ],
+  "fellowship-in-ambulatory-ecg-monitoring": [
+    {
+      "title": "Fellowship in holter monitoring",
+      "slug": "fellowship-in-holter-monitoring"
+    },
+    {
+      "title": "Fellowship in ECG interpretation",
+      "slug": "fellowship-in-ecg-interpretation"
+    }
+  ],
+  "fellowship-in-amenorrhea-and-oligomenorrhea": [
+    {
+      "title": "Fellowship in ovulatory disorders",
+      "slug": "fellowship-in-ovulatory-disorders"
+    },
+    {
+      "title": "Fellowship in adolescent menstrual disorders",
+      "slug": "fellowship-in-adolescent-menstrual-disorders"
+    }
+  ],
+  "fellowship-in-anaemia-in-pregnancy": [
+    {
+      "title": "Fellowship in maternal nutrition",
+      "slug": "fellowship-in-maternal-nutrition"
+    },
+    {
+      "title": "Fellowship in multiple pregnancy management",
+      "slug": "fellowship-in-multiple-pregnancy-management"
+    }
+  ],
+  "fellowship-in-andrology": [
+    {
+      "title": "Fellowship in female and male infertility",
+      "slug": "fellowship-in-male-female-infertility"
+    },
+    {
+      "title": "Fellowship in sexology",
+      "slug": "fellowship-in-sexology"
+    }
+  ],
+  "fellowship-in-anesthesia": [
+    {
+      "title": "Fellowship in pain management",
+      "slug": "fellowship-in-pain-management"
+    },
+    {
+      "title": "PG Diploma in anesthesiology",
+      "slug": "pg-diploma-in-anesthesiology"
+    }
+  ],
+  "fellowship-in-anorectal-plus-laser-proctology": [
+    {
+      "title": "Fellowship in minimal invasive proctology",
+      "slug": "fellowship-in-minimal-invasive-proctology"
+    },
+    {
+      "title": "Fellowship in colorectal surgery",
+      "slug": "fellowship-in-colorectal-surgery"
+    }
+  ],
+  "fellowship-in-antibody-based-cancer-treatment": [
+    {
+      "title": "Fellowship in molecularly targeted therapy",
+      "slug": "fellowship-in-molecularly-targeted-therapy"
+    },
+    {
+      "title": "Fellowship in biological cancer therapy",
+      "slug": "fellowship-in-biological-cancer-therapy"
+    }
+  ],
+  "fellowship-in-arthroplasty": [
+    {
+      "title": "Fellowship in joint replacement",
+      "slug": "fellowship-in-joint-replacement"
+    },
+    {
+      "title": "Fellowship in orthopedic",
+      "slug": "fellowship-in-orthopedic"
+    }
+  ],
+  "fellowship-in-arthroscopy": [
+    {
+      "title": "Fellowship in arthroscopy and sports medicine",
+      "slug": "fellowship-in-arthroscopy-and-sports-medicine"
+    },
+    {
+      "title": "Fellowship in musculoskeletal medicine",
+      "slug": "fellowship-in-musculoskeletal"
+    }
+  ],
+  "fellowship-in-arthroscopy-and-sports-medicine": [
+    {
+      "title": "Fellowship in arthroscopy",
+      "slug": "fellowship-in-arthroscopy"
+    },
+    {
+      "title": "Fellowship in sports medicine",
+      "slug": "fellowship-in-sports-medicine"
+    }
+  ],
+  "fellowship-in-artificial-intelligence-in-cardiology": [
+    {
+      "title": "Fellowship in digital cardiology",
+      "slug": "fellowship-in-digital-cardiology"
+    },
+    {
+      "title": "Fellowship in artificial intelligence in oncology",
+      "slug": "fellowship-in-artificial-intelligence-in-oncology"
+    }
+  ],
+  "fellowship-in-artificial-intelligence-in-oncology": [
+    {
+      "title": "Fellowship in digital oncology",
+      "slug": "fellowship-in-digital-oncology"
+    },
+    {
+      "title": "Fellowship in supportive oncology",
+      "slug": "fellowship-in-supportive-oncology"
+    }
+  ],
+  "fellowship-in-assisted-reproductive-technology-art": [
+    {
+      "title": "Fellowship in IVF management",
+      "slug": "fellowship-in-ivf-management"
+    },
+    {
+      "title": "Fellowship in clinical embryology",
+      "slug": "fellowship-in-clinical-embryology"
+    }
+  ],
+  "fellowship-in-autoimmune-cardiovascular-diseases": [
+    {
+      "title": "Fellowship in advanced cardiology",
+      "slug": "fellowship-in-advanced-cardiology"
+    },
+    {
+      "title": "Fellowship in geriatric cardiology",
+      "slug": "fellowship-in-geriatric-cardiology"
+    }
+  ],
+  "fellowship-in-bariatric-surgery": [
+    {
+      "title": "Fellowship in minimal access surgery",
+      "slug": "fellowship-in-minimal-access-surgery"
+    },
+    {
+      "title": "Fellowship in gastrointestinal GI surgery",
+      "slug": "fellowship-in-gastrointestinal-gi-surgery"
+    }
+  ],
+  "fellowship-in-benign-gynaecological-disorders": [
+    {
+      "title": "Fellowship in clinical gynaecology",
+      "slug": "fellowship-in-clinical-gynaecology"
+    },
+    {
+      "title": "Fellowship in uterine fibroid management",
+      "slug": "fellowship-in-uterine-fibroid-management"
+    }
+  ],
+  "fellowship-in-biological-cancer-therapy": [
+    {
+      "title": "Fellowship in cancer therapeutics",
+      "slug": "fellowship-in-cancer-therapeutics"
+    },
+    {
+      "title": "Fellowship in antibody based cancer treatment",
+      "slug": "fellowship-in-antibody-based-cancer-treatment"
+    }
+  ],
+  "fellowship-in-bone-and-soft-tissue-medical-oncology": [
+    {
+      "title": "Fellowship in orthopedic oncology",
+      "slug": "fellowship-in-orthopedic-oncology"
+    },
+    {
+      "title": "PG Diploma in oncology",
+      "slug": "pg-diploma-in-oncology"
+    }
+  ],
+  "fellowship-in-bone-marrow-transplant": [
+    {
+      "title": "Fellowship in hemato oncology",
+      "slug": "fellowship-in-hemato-oncology"
+    },
+    {
+      "title": "Fellowship in CAR T cell therapy",
+      "slug": "fellowship-in-car-t-cell-therapy"
+    }
+  ],
+  "fellowship-in-brachytherapy": [
+    {
+      "title": "Fellowship in radiation oncology",
+      "slug": "fellowship-in-radiation-oncology"
+    },
+    {
+      "title": "Fellowship in stereotactic body radiotherapy",
+      "slug": "fellowship-in-stereotactic-body-radiotherapy"
+    }
+  ],
+  "fellowship-in-brain-tumour-medicine": [
+    {
+      "title": "Fellowship in neuro oncology",
+      "slug": "fellowship-in-neuro-oncology"
+    },
+    {
+      "title": "Fellowship in metastatic brain tumour management",
+      "slug": "fellowship-in-metastatic-brain-tumour-management"
+    }
+  ],
+  "fellowship-in-breast-health-and-womens-health": [
+    {
+      "title": "Fellowship in breast surgery",
+      "slug": "fellowship-in-breast-surgery"
+    },
+    {
+      "title": "Fellowship in breast medical oncology",
+      "slug": "fellowship-in-breast-medical-oncology"
+    }
+  ],
+  "fellowship-in-breast-medical-oncology": [
+    {
+      "title": "Fellowship in breast onco surgery",
+      "slug": "fellowship-in-breast-onco-surgery"
+    },
+    {
+      "title": "Fellowship in breast health and women's health",
+      "slug": "fellowship-in-breast-health-and-womens-health"
+    }
+  ],
+  "fellowship-in-breast-onco-surgery": [
+    {
+      "title": "Fellowship in breast surgery",
+      "slug": "fellowship-in-breast-surgery"
+    },
+    {
+      "title": "Fellowship in breast medical oncology",
+      "slug": "fellowship-in-breast-medical-oncology"
+    }
+  ],
+  "fellowship-in-breast-surgery": [
+    {
+      "title": "Fellowship in breast onco surgery",
+      "slug": "fellowship-in-breast-onco-surgery"
+    },
+    {
+      "title": "Fellowship in breast health and women's health",
+      "slug": "fellowship-in-breast-health-and-womens-health"
+    }
+  ],
+  "fellowship-in-burn-reconstructive-surgery": [
+    {
+      "title": "Fellowship in plastic surgery",
+      "slug": "fellowship-in-plastic-surgery"
+    },
+    {
+      "title": "Fellowship in trauma surgery",
+      "slug": "fellowship-in-trauma-surgery"
+    }
+  ],
+  "fellowship-in-cancer-biomarker-testing": [
+    {
+      "title": "Fellowship in precision diagnostic oncology",
+      "slug": "fellowship-in-precision-diagnostic-oncology"
+    },
+    {
+      "title": "Fellowship in molecular pathology",
+      "slug": "fellowship-in-molecular-pathology"
+    }
+  ],
+  "fellowship-in-cancer-epidemiology": [
+    {
+      "title": "Fellowship in cancer research",
+      "slug": "fellowship-in-cancer-research"
+    },
+    {
+      "title": "Fellowship in social preventive medicine",
+      "slug": "fellowship-in-social-preventive-medicine"
+    }
+  ],
+  "fellowship-in-cancer-genetics": [
+    {
+      "title": "Fellowship in cancer genomics",
+      "slug": "fellowship-in-cancer-genomics"
+    },
+    {
+      "title": "Fellowship in genetic counselling in oncology",
+      "slug": "fellowship-in-genetic-counselling-in-oncology"
+    }
+  ],
+  "fellowship-in-cancer-genomics": [
+    {
+      "title": "Fellowship in cancer genetics",
+      "slug": "fellowship-in-cancer-genetics"
+    },
+    {
+      "title": "Fellowship in precision oncology",
+      "slug": "fellowship-in-precision-oncology"
+    }
+  ],
+  "fellowship-in-cancer-immunotherapy": [
+    {
+      "title": "Fellowship in immune check point inhibitors",
+      "slug": "fellowship-in-immune-checkpoint-inhibitors"
+    },
+    {
+      "title": "Fellowship in CAR T cell therapy",
+      "slug": "fellowship-in-car-t-cell-therapy"
+    }
+  ],
+  "fellowship-in-cancer-pharmacology": [
+    {
+      "title": "Fellowship in cancer therapeutics",
+      "slug": "fellowship-in-cancer-therapeutics"
+    },
+    {
+      "title": "Fellowship in chemotherapy management",
+      "slug": "fellowship-in-chemotherapy-management"
+    }
+  ],
+  "fellowship-in-cancer-prevention": [
+    {
+      "title": "Fellowship in preventive oncology",
+      "slug": "fellowship-in-preventive-oncology"
+    },
+    {
+      "title": "Fellowship in tobacco cessation and cancer prevention",
+      "slug": "fellowship-in-tobacco-cessation-and-cancer-prevention"
+    }
+  ],
+  "fellowship-in-cancer-research": [
+    {
+      "title": "Fellowship in cancer epidemiology",
+      "slug": "fellowship-in-cancer-epidemiology"
+    },
+    {
+      "title": "Certificate in research methodology",
+      "slug": "certificate-in-research-methodology"
+    }
+  ],
+  "fellowship-in-cancer-risk-assessment": [
+    {
+      "title": "Fellowship in clinical cancer screening",
+      "slug": "fellowship-in-clinical-cancer-screening"
+    },
+    {
+      "title": "Fellowship in hereditary cancer syndromes",
+      "slug": "fellowship-in-hereditary-cancer-syndromes"
+    }
+  ],
+  "fellowship-in-cancer-symptom-management": [
+    {
+      "title": "Fellowship in supportive oncology",
+      "slug": "fellowship-in-supportive-oncology"
+    },
+    {
+      "title": "Fellowship in palliative oncology",
+      "slug": "fellowship-in-palliative-oncology"
+    }
+  ],
+  "fellowship-in-cancer-therapeutics": [
+    {
+      "title": "Fellowship in targeted cancer therapy",
+      "slug": "fellowship-in-targeted-cancer-therapy"
+    },
+    {
+      "title": "Fellowship in cancer pharmacology",
+      "slug": "fellowship-in-cancer-pharmacology"
+    }
+  ],
+  "fellowship-in-car-t-cell-therapy": [
+    {
+      "title": "Fellowship in bone marrow transplant",
+      "slug": "fellowship-in-bone-marrow-transplant"
+    },
+    {
+      "title": "Fellowship in tumour immunology",
+      "slug": "fellowship-in-tumour-immunology"
+    }
+  ],
+  "fellowship-in-cardiac-amyloidosis": [
+    {
+      "title": "Fellowship in advanced heart failure",
+      "slug": "fellowship-in-advanced-heart-failure"
+    },
+    {
+      "title": "Fellowship in cardiac MRI",
+      "slug": "fellowship-in-cardiac-mri"
+    }
+  ],
+  "fellowship-in-cardiac-arrhythmia-management": [
+    {
+      "title": "Fellowship in cardiac electrophysiology",
+      "slug": "fellowship-in-cardiac-electrophysiology"
+    },
+    {
+      "title": "Fellowship in heart rhythm disorders",
+      "slug": "fellowship-in-heart-rhythm-disorders"
+    }
+  ],
+  "fellowship-in-cardiac-critical-care": [
+    {
+      "title": "Fellowship in cardiac intensive care",
+      "slug": "fellowship-in-cardiac-intensive-care"
+    },
+    {
+      "title": "Fellowship in cardiogenic shock management",
+      "slug": "fellowship-in-cardiogenic-shock-management"
+    }
+  ],
+  "fellowship-in-cardiac-ct": [
+    {
+      "title": "Fellowship in cardiac MRI",
+      "slug": "fellowship-in-cardiac-mri"
+    },
+    {
+      "title": "Fellowship in coronary imaging",
+      "slug": "fellowship-in-coronary-imaging"
+    }
+  ],
+  "fellowship-in-cardiac-electrophysiology": [
+    {
+      "title": "Fellowship in cardiac arrhythmia management",
+      "slug": "fellowship-in-cardiac-arrhythmia-management"
+    },
+    {
+      "title": "Fellowship in pacemaker and device management",
+      "slug": "fellowship-in-pacemaker-and-device-management"
+    }
+  ],
+  "fellowship-in-cardiac-intensive-care": [
+    {
+      "title": "Fellowship in cardiac critical care",
+      "slug": "fellowship-in-cardiac-critical-care"
+    },
+    {
+      "title": "Fellowship in acute cardiac care",
+      "slug": "fellowship-in-acute-cardiac-care"
+    }
+  ],
+  "fellowship-in-cardiac-intervention": [
+    {
+      "title": "Fellowship in interventional cardiology",
+      "slug": "fellowship-in-interventional-cardiology"
+    },
+    {
+      "title": "Fellowship in complex coronary intervention",
+      "slug": "fellowship-in-complex-coronary-interventions"
+    }
+  ],
+  "fellowship-in-cardiac-mri": [
+    {
+      "title": "Fellowship in cardiovascular imaging",
+      "slug": "fellowship-in-cardiovascular-imaging"
+    },
+    {
+      "title": "Fellowship in cardiac amyloidosis",
+      "slug": "fellowship-in-cardiac-amyloidosis"
+    }
+  ],
+  "fellowship-in-cardiac-rehabilitation": [
+    {
+      "title": "Fellowship in lifestyle cardiology",
+      "slug": "fellowship-in-lifestyle-cardiology"
+    },
+    {
+      "title": "Fellowship in sports cardiology",
+      "slug": "fellowship-in-sports-cardiology"
+    }
+  ],
+  "fellowship-in-cardiac-surgery": [
+    {
+      "title": "Fellowship in cardiothoracic surgery",
+      "slug": "fellowship-in-cardiothoracic-surgery"
+    },
+    {
+      "title": "Fellowship in minimally invasive cardiac surgery",
+      "slug": "fellowship-in-minimally-invasive-cardiac-surgery"
+    }
+  ],
+  "fellowship-in-cardio-diabetology": [
+    {
+      "title": "PG Diploma in diabetology",
+      "slug": "pg-diploma-in-diabetology"
+    },
+    {
+      "title": "Fellowship in lipidology",
+      "slug": "fellowship-in-lipidology"
+    }
+  ],
+  "fellowship-in-cardio-obstetrics": [
+    {
+      "title": "Fellowship in cardiovascular medicine in pregnancy",
+      "slug": "fellowship-in-cardiovascular-medicine-in-pregnancy"
+    },
+    {
+      "title": "Fellowship in hypertensive disorders of pregnancy",
+      "slug": "fellowship-in-hypertensive-disorders-of-pregnancy"
+    }
+  ],
+  "fellowship-in-cardio-oncology": [
+    {
+      "title": "Fellowship in preventive cardiology",
+      "slug": "fellowship-in-preventive-cardiology"
+    },
+    {
+      "title": "PG Diploma in clinical cardiology",
+      "slug": "pg-diploma-in-clinical-cardiology"
+    }
+  ],
+  "fellowship-in-cardio-renal-medicine": [
+    {
+      "title": "Fellowship in cardiometabolic medicine",
+      "slug": "fellowship-in-cardiometabolic-medicine"
+    },
+    {
+      "title": "PG Diploma in renal medicine",
+      "slug": "pg-diploma-in-renal-medicine"
+    }
+  ],
+  "fellowship-in-cardiogenic-shock-management": [
+    {
+      "title": "Fellowship in cardiac critical care",
+      "slug": "fellowship-in-cardiac-critical-care"
+    },
+    {
+      "title": "Fellowship in advanced heart failure",
+      "slug": "fellowship-in-advanced-heart-failure"
+    }
+  ],
+  "fellowship-in-cardiometabolic-medicine": [
+    {
+      "title": "Fellowship in lipidology",
+      "slug": "fellowship-in-lipidology"
+    },
+    {
+      "title": "Fellowship in cardio renal medicine",
+      "slug": "fellowship-in-cardio-renal-medicine"
+    }
+  ],
+  "fellowship-in-cardiothoracic-surgery": [
+    {
+      "title": "Fellowship in cardiac surgery",
+      "slug": "fellowship-in-cardiac-surgery"
+    },
+    {
+      "title": "Fellowship in thoracic surgery",
+      "slug": "fellowship-in-thoracic-surgery"
+    }
+  ],
+  "fellowship-in-cardiovascular": [
+    {
+      "title": "Fellowship in cardiovascular surgery",
+      "slug": "fellowship-in-cardiovascular-surgery"
+    },
+    {
+      "title": "PG Diploma in clinical cardiology",
+      "slug": "pg-diploma-in-clinical-cardiology"
+    }
+  ],
+  "fellowship-in-cardiovascular-genetics": [
+    {
+      "title": "Fellowship in precision cardiovascular medicine",
+      "slug": "fellowship-in-precision-cardiovascular-medicine"
+    },
+    {
+      "title": "Fellowship in reproductive genetics",
+      "slug": "fellowship-in-reproductive-genetics"
+    }
+  ],
+  "fellowship-in-cardiovascular-imaging": [
+    {
+      "title": "Fellowship in cardiac CT",
+      "slug": "fellowship-in-cardiac-ct"
+    },
+    {
+      "title": "Fellowship in nuclear cardiology",
+      "slug": "fellowship-in-nuclear-cardiology"
+    }
+  ],
+  "fellowship-in-cardiovascular-medicine-in-pregnancy": [
+    {
+      "title": "Fellowship in cardio obstetrics",
+      "slug": "fellowship-in-cardio-obstetrics"
+    },
+    {
+      "title": "Fellowship in high risk pregnancy",
+      "slug": "fellowship-in-high-risk-pregnancy"
+    }
+  ],
+  "fellowship-in-cardiovascular-risk-management": [
+    {
+      "title": "Fellowship in hypertension management",
+      "slug": "fellowship-in-hypertension-management"
+    },
+    {
+      "title": "Fellowship in precision cardiovascular medicine",
+      "slug": "fellowship-in-precision-cardiovascular-medicine"
+    }
+  ],
+  "fellowship-in-cardiovascular-surgery": [
+    {
+      "title": "Fellowship in vascular surgery",
+      "slug": "fellowship-in-vascular-surgery"
+    },
+    {
+      "title": "Fellowship in cardiovascular",
+      "slug": "fellowship-in-cardiovascular"
+    }
+  ],
+  "fellowship-in-central-nervous-system-oncology": [
+    {
+      "title": "Fellowship in neuro oncology",
+      "slug": "fellowship-in-neuro-oncology"
+    },
+    {
+      "title": "Fellowship in clinical neuro oncology",
+      "slug": "fellowship-in-clinical-neuro-oncology"
+    }
+  ],
+  "fellowship-in-cervical-cancer": [
+    {
+      "title": "Fellowship in gynaecologic oncology",
+      "slug": "fellowship-in-gynecologic-oncology"
+    },
+    {
+      "title": "Fellowship in oncogynecology",
+      "slug": "fellowship-in-oncogynecology"
+    }
+  ],
+  "fellowship-in-cervical-cancer-screening": [
+    {
+      "title": "Fellowship in clinical cancer screening",
+      "slug": "fellowship-in-clinical-cancer-screening"
+    },
+    {
+      "title": "Fellowship in preventive gynaecology",
+      "slug": "fellowship-in-preventive-gynaecology"
+    }
+  ],
+  "fellowship-in-chemotherapy-management": [
+    {
+      "title": "Fellowship in systemic cancer therapy",
+      "slug": "fellowship-in-systemic-cancer-therapy"
+    },
+    {
+      "title": "Fellowship in cancer pharmacology",
+      "slug": "fellowship-in-cancer-pharmacology"
+    }
+  ],
+  "fellowship-in-child-psychiatry": [
+    {
+      "title": "PG Diploma in child psychiatry",
+      "slug": "pg-diploma-in-child-psychiatry"
+    },
+    {
+      "title": "Fellowship in paediatric psychology",
+      "slug": "fellowship-in-paediatric-psychology"
+    }
+  ],
+  "fellowship-in-chronic-pelvic-pain-management": [
+    {
+      "title": "Fellowship in endometriosis management",
+      "slug": "fellowship-in-endometriosis-management"
+    },
+    {
+      "title": "Fellowship in pelvic inflammatory diseases",
+      "slug": "fellowship-in-pelvic-inflammatory-disease"
+    }
+  ],
+  "fellowship-in-clinical-cancer-screening": [
+    {
+      "title": "Fellowship in cervical cancer screening",
+      "slug": "fellowship-in-cervical-cancer-screening"
+    },
+    {
+      "title": "Fellowship in cancer risk assessment",
+      "slug": "fellowship-in-cancer-risk-assessment"
+    }
+  ],
+  "fellowship-in-clinical-cardiology": [
+    {
+      "title": "Certificate in clinical cardiology",
+      "slug": "certificate-in-clinical-cardiology"
+    },
+    {
+      "title": "Fellowship in non invasive cardiology",
+      "slug": "fellowship-in-non-invasive-cardiology"
+    }
+  ],
+  "fellowship-in-clinical-embryology": [
+    {
+      "title": "Fellowship in embryology",
+      "slug": "fellowship-in-embryology"
+    },
+    {
+      "title": "Fellowship in assisted reproductive technology (ART)",
+      "slug": "fellowship-in-assisted-reproductive-technology-art"
+    }
+  ],
+  "fellowship-in-clinical-genetics": [
+    {
+      "title": "Fellowship in molecular genetics",
+      "slug": "fellowship-in-molecular-genetics"
+    },
+    {
+      "title": "Fellowship in pediatric genetics and metabolism",
+      "slug": "fellowship-in-pediatric-genetics-and-metabolism"
+    }
+  ],
+  "fellowship-in-clinical-gynaecology": [
+    {
+      "title": "Fellowship in obstetrics and gynaecology",
+      "slug": "fellowship-in-obstetrics-and-gynaecology"
+    },
+    {
+      "title": "Fellowship in benign gynaecological disorders",
+      "slug": "fellowship-in-benign-gynaecological-disorders"
+    }
+  ],
+  "fellowship-in-clinical-neuro-oncology": [
+    {
+      "title": "Fellowship in molecular neuro oncology",
+      "slug": "fellowship-in-molecular-neuro-oncology"
+    },
+    {
+      "title": "Fellowship in central nervous system oncology",
+      "slug": "fellowship-in-central-nervous-system-oncology"
+    }
+  ],
+  "fellowship-in-clinical-neurophysiology": [
+    {
+      "title": "Fellowship in neurophysiology",
+      "slug": "fellowship-in-neurophysiology"
+    },
+    {
+      "title": "Fellowship in movement disorders",
+      "slug": "fellowship-in-movement-disorders"
+    }
+  ],
+  "fellowship-in-clinical-nutrition": [
+    {
+      "title": "Fellowship in pediatrics nutrition",
+      "slug": "fellowship-in-pediatrics-nutrition"
+    },
+    {
+      "title": "Certificate in clinical nutrition and dietetics",
+      "slug": "certificate-in-clinical-nutrition-and-dietetics"
+    }
+  ],
+  "fellowship-in-clinical-obstetric-ultrasound": [
+    {
+      "title": "Fellowship in gynaecological ultrasound",
+      "slug": "fellowship-in-gynaecological-ultrasound"
+    },
+    {
+      "title": "Fellowship in ultrasound in high risk pregnancy",
+      "slug": "fellowship-in-ultrasound-in-high-risk-pregnancy"
+    }
+  ],
+  "fellowship-in-clinical-oncology": [
+    {
+      "title": "Fellowship in oncology",
+      "slug": "fellowship-in-oncology"
+    },
+    {
+      "title": "Fellowship in clinical trials in oncology",
+      "slug": "fellowship-in-clinical-trials-in-oncology"
+    }
+  ],
+  "fellowship-in-clinical-radiation-oncology": [
+    {
+      "title": "Fellowship in radiation treatment planning",
+      "slug": "fellowship-in-radiation-treatment-planning"
+    },
+    {
+      "title": "Fellowship in advanced radiation oncology",
+      "slug": "fellowship-in-advanced-radiation-oncology"
+    }
+  ],
+  "fellowship-in-clinical-trials-in-oncology": [
+    {
+      "title": "Fellowship in advanced medical oncology",
+      "slug": "fellowship-in-advanced-medical-oncology"
+    },
+    {
+      "title": "Fellowship in clinical oncology",
+      "slug": "fellowship-in-clinical-oncology"
+    }
+  ],
+  "fellowship-in-colorectal-surgery": [
+    {
+      "title": "Fellowship in gastrointestinal surgery",
+      "slug": "fellowship-in-gastrointestinal-surgery"
+    },
+    {
+      "title": "Fellowship in anorectal plus laser proctology",
+      "slug": "fellowship-in-anorectal-plus-laser-proctology"
+    }
+  ],
+  "fellowship-in-complex-coronary-interventions": [
+    {
+      "title": "Fellowship in cardiac intervention",
+      "slug": "fellowship-in-cardiac-intervention"
+    },
+    {
+      "title": "Fellowship in coronary angiography",
+      "slug": "fellowship-in-coronary-angiography"
+    }
+  ],
+  "fellowship-in-congenital-heart-disease": [
+    {
+      "title": "Fellowship in adult congenital heart disease",
+      "slug": "fellowship-in-adult-congenital-heart-disease"
+    },
+    {
+      "title": "Fellowship in pediatric cardiology",
+      "slug": "fellowship-in-pediatric-cardiology"
+    }
+  ],
+  "fellowship-in-contraceptive-medicine": [
+    {
+      "title": "Fellowship in family planning",
+      "slug": "fellowship-in-family-planning"
+    },
+    {
+      "title": "Fellowship in sexual and reproductive health",
+      "slug": "fellowship-in-sexual-and-reproductive-health"
+    }
+  ],
+  "fellowship-in-cornea": [
+    {
+      "title": "Fellowship in corneal and refractive surgery",
+      "slug": "fellowship-in-corneal-and-refractive-surgery"
+    },
+    {
+      "title": "Fellowship in phacoemulsification",
+      "slug": "fellowship-in-phacoemulsification"
+    }
+  ],
+  "fellowship-in-corneal-and-refractive-surgery": [
+    {
+      "title": "Fellowship in refractive surgeries",
+      "slug": "fellowship-in-refractive-surgeries"
+    },
+    {
+      "title": "Fellowship in cornea",
+      "slug": "fellowship-in-cornea"
+    }
+  ],
+  "fellowship-in-coronary-angiography": [
+    {
+      "title": "Fellowship in cardiac intervention",
+      "slug": "fellowship-in-cardiac-intervention"
+    },
+    {
+      "title": "Fellowship in coronary imaging",
+      "slug": "fellowship-in-coronary-imaging"
+    }
+  ],
+  "fellowship-in-coronary-imaging": [
+    {
+      "title": "Fellowship in coronary angiography",
+      "slug": "fellowship-in-coronary-angiography"
+    },
+    {
+      "title": "Fellowship in cardiac CT",
+      "slug": "fellowship-in-cardiac-ct"
+    }
+  ],
+  "fellowship-in-cosmetic-gynecology": [
+    {
+      "title": "Fellowship in cosmetic surgery",
+      "slug": "fellowship-in-cosmetic-surgery"
+    },
+    {
+      "title": "Fellowship in liposuction",
+      "slug": "fellowship-in-liposuction"
+    }
+  ],
+  "fellowship-in-cosmetic-surgery": [
+    {
+      "title": "Fellowship in rhinoplasty",
+      "slug": "fellowship-in-rhinoplasty"
+    },
+    {
+      "title": "Fellowship in cosmetic gynecology",
+      "slug": "fellowship-in-cosmetic-gynecology"
+    }
+  ],
+  "fellowship-in-cosmetology": [
+    {
+      "title": "PG Diploma in cosmetology",
+      "slug": "pg-diploma-in-cosmetology"
+    },
+    {
+      "title": "Fellowship in facial aesthetic cosmetology",
+      "slug": "fellowship-in-facial-aesthetic-cosmetology"
+    }
+  ],
+  "fellowship-in-cosmetology-aesthetic-medicine": [
+    {
+      "title": "Fellowship in facial aesthetic cosmetology",
+      "slug": "fellowship-in-facial-aesthetic-cosmetology"
+    },
+    {
+      "title": "Fellowship in trichology",
+      "slug": "fellowship-in-trichology"
+    }
+  ],
+  "fellowship-in-cytopathology": [
+    {
+      "title": "Fellowship in oncopathology",
+      "slug": "fellowship-in-oncopathology"
+    },
+    {
+      "title": "Fellowship in immunohistochemistry",
+      "slug": "fellowship-in-immunohistochemistry"
+    }
+  ],
+  "fellowship-in-critical-care": [
+    {
+      "title": "Fellowship in toxicology",
+      "slug": "fellowship-in-toxicology"
+    },
+    {
+      "title": "PG Diploma in emergency medicine",
+      "slug": "pg-diploma-in-emergency-medicine"
+    }
+  ],
+  "fellowship-in-dentistry": [
+    {
+      "title": "Fellowship in prosthodontics",
+      "slug": "fellowship-in-prosthodontics"
+    },
+    {
+      "title": "PG Diploma in restorative dentistry",
+      "slug": "pg-diploma-in-restorative-dentistry"
+    }
+  ],
+  "fellowship-in-dermatology": [
+    {
+      "title": "Fellowship in dermatosurgery",
+      "slug": "fellowship-in-dermatosurgery"
+    },
+    {
+      "title": "Fellowship in dermatopathology",
+      "slug": "fellowship-in-dermatopathology"
+    }
+  ],
+  "fellowship-in-dermatopathology": [
+    {
+      "title": "Fellowship in histopathology",
+      "slug": "fellowship-in-histopathology"
+    },
+    {
+      "title": "Fellowship in dermatology",
+      "slug": "fellowship-in-dermatology"
+    }
+  ],
+  "fellowship-in-dermatosurgery": [
+    {
+      "title": "Fellowship in dermatology",
+      "slug": "fellowship-in-dermatology"
+    },
+    {
+      "title": "Fellowship in cosmetic surgery",
+      "slug": "fellowship-in-cosmetic-surgery"
+    }
+  ],
+  "fellowship-in-diabetes-and-metabolic-disorders-in-pregnancy": [
+    {
+      "title": "Fellowship in gestational diabetes management",
+      "slug": "fellowship-in-gestational-diabetes-management"
+    },
+    {
+      "title": "Fellowship in obesity management in pregnancy",
+      "slug": "fellowship-in-obesity-management-in-pregnancy"
+    }
+  ],
+  "fellowship-in-diabetic-foot": [
+    {
+      "title": "Fellowship in diabetology",
+      "slug": "fellowship-in-diabetology"
+    },
+    {
+      "title": "Certificate in diabetic foot care",
+      "slug": "certificate-in-diabetic-foot-care"
+    }
+  ],
+  "fellowship-in-diabetology": [
+    {
+      "title": "Certificate in diabetology",
+      "slug": "certificate-in-diabetology"
+    },
+    {
+      "title": "Fellowship in diabetic foot",
+      "slug": "fellowship-in-diabetic-foot"
+    }
+  ],
+  "fellowship-in-digital-cardiology": [
+    {
+      "title": "Fellowship in telecardiology",
+      "slug": "fellowship-in-telecardiology"
+    },
+    {
+      "title": "Fellowship in artificial intelligence in cardiology",
+      "slug": "fellowship-in-artificial-intelligence-in-cardiology"
+    }
+  ],
+  "fellowship-in-digital-oncology": [
+    {
+      "title": "Fellowship in artificial intelligence in oncology",
+      "slug": "fellowship-in-artificial-intelligence-in-oncology"
+    },
+    {
+      "title": "Fellowship in artificial intelligence in cardiology",
+      "slug": "fellowship-in-artificial-intelligence-in-cardiology"
+    }
+  ],
+  "fellowship-in-ecg-interpretation": [
+    {
+      "title": "Certificate in ECG interpretation",
+      "slug": "certificate-in-ecg-interpretation"
+    },
+    {
+      "title": "Fellowship in ambulatory ECG monitoring",
+      "slug": "fellowship-in-ambulatory-ecg-monitoring"
+    }
+  ],
+  "fellowship-in-echocardiography": [
+    {
+      "title": "PG Diploma in echocardiography",
+      "slug": "pg-diploma-in-echocardiography"
+    },
+    {
+      "title": "Certificate in echocardiography",
+      "slug": "certificate-in-echocardiography"
+    }
+  ],
+  "fellowship-in-embryology": [
+    {
+      "title": "PG Diploma in embryology",
+      "slug": "pg-diploma-in-embryology"
+    },
+    {
+      "title": "Fellowship in clinical embryology",
+      "slug": "fellowship-in-clinical-embryology"
+    }
+  ],
+  "fellowship-in-emergency-medicine": [
+    {
+      "title": "Certificate in emergency medicine",
+      "slug": "certificate-in-emergency-medicine"
+    },
+    {
+      "title": "Fellowship in toxicology",
+      "slug": "fellowship-in-toxicology"
+    }
+  ],
+  "fellowship-in-endocrine-oncology": [
+    {
+      "title": "Fellowship in endocrinology",
+      "slug": "fellowship-in-endocrinology"
+    },
+    {
+      "title": "Fellowship in surgical oncology",
+      "slug": "fellowship-in-surgical-oncology"
+    }
+  ],
+  "fellowship-in-endocrinology": [
+    {
+      "title": "Certificate in endocrinology",
+      "slug": "certificate-in-endocrinology"
+    },
+    {
+      "title": "Fellowship in endocrine oncology",
+      "slug": "fellowship-in-endocrine-oncology"
+    }
+  ],
+  "fellowship-in-endodontics": [
+    {
+      "title": "Fellowship in endodontics with rotary",
+      "slug": "fellowship-in-endodontics-with-rotary"
+    },
+    {
+      "title": "Fellowship in laser cosmetic dentistry",
+      "slug": "fellowship-in-laser-cosmetic-dentistry"
+    }
+  ],
+  "fellowship-in-endodontics-with-rotary": [
+    {
+      "title": "Fellowship in endodontics",
+      "slug": "fellowship-in-endodontics"
+    },
+    {
+      "title": "PG Diploma in endodontics",
+      "slug": "pg-diploma-in-endodontics"
+    }
+  ],
+  "fellowship-in-endometriosis-management": [
+    {
+      "title": "Fellowship in adenomyosis management",
+      "slug": "fellowship-in-adenomyosis-management"
+    },
+    {
+      "title": "Fellowship in chronic pelvic pain management",
+      "slug": "fellowship-in-chronic-pelvic-pain-management"
+    }
+  ],
+  "fellowship-in-endoscopic-spine-surgery": [
+    {
+      "title": "Fellowship in spine surgery",
+      "slug": "fellowship-in-spine-surgery"
+    },
+    {
+      "title": "Fellowship in neuroendoscopy",
+      "slug": "fellowship-in-neuroendoscopy"
+    }
+  ],
+  "fellowship-in-endoscopy": [
+    {
+      "title": "Fellowship in endourology",
+      "slug": "fellowship-in-endourology"
+    },
+    {
+      "title": "Fellowship in GI endoscopy",
+      "slug": "fellowship-in-gi-endoscopy"
+    }
+  ],
+  "fellowship-in-endourology": [
+    {
+      "title": "Fellowship in robotic urology",
+      "slug": "fellowship-in-robotic-urology"
+    },
+    {
+      "title": "Fellowship in endoscopy",
+      "slug": "fellowship-in-endoscopy"
+    }
+  ],
+  "fellowship-in-ent-otorhinolaryngology": [
+    {
+      "title": "PG Diploma in ENT",
+      "slug": "pg-diploma-in-ent"
+    },
+    {
+      "title": "Fellowship in paediatric ENT",
+      "slug": "fellowship-in-paediatric-ent"
+    }
+  ],
+  "fellowship-in-facial-aesthetic-cosmetology": [
+    {
+      "title": "Fellowship in cosmetology and aesthetic medicine",
+      "slug": "fellowship-in-cosmetology-aesthetic-medicine"
+    },
+    {
+      "title": "PG Diploma in cosmetology and aesthetic medicine",
+      "slug": "pg-diploma-in-cosmetology-and-aesthetic-medicine"
+    }
+  ],
+  "fellowship-in-family-medicine": [
+    {
+      "title": "PG Diploma in family medicine",
+      "slug": "pg-diploma-in-family-medicine"
+    },
+    {
+      "title": "Certificate in family medicine",
+      "slug": "certificate-in-family-medicine"
+    }
+  ],
+  "fellowship-in-family-planning": [
+    {
+      "title": "Fellowship in contraceptive medicine",
+      "slug": "fellowship-in-contraceptive-medicine"
+    },
+    {
+      "title": "Fellowship in adolescent reproductive health",
+      "slug": "fellowship-in-adolescent-reproductive-health"
+    }
+  ],
+  "fellowship-in-female-sexual-dysfunction": [
+    {
+      "title": "Fellowship in sexology",
+      "slug": "fellowship-in-sexology"
+    },
+    {
+      "title": "Fellowship in female urinary incontinence",
+      "slug": "fellowship-in-female-urinary-incontinence"
+    }
+  ],
+  "fellowship-in-female-urinary-incontinence": [
+    {
+      "title": "Fellowship in female sexual dysfunction",
+      "slug": "fellowship-in-female-sexual-dysfunction"
+    },
+    {
+      "title": "Fellowship in pelvic floor rehabilitation",
+      "slug": "fellowship-in-pelvic-floor-rehabilitation"
+    }
+  ],
+  "fellowship-in-fertility-preservation": [
+    {
+      "title": "Fellowship in premature ovarian insufficiency",
+      "slug": "fellowship-in-premature-ovarian-insufficiency"
+    },
+    {
+      "title": "Fellowship in restorative reproductive medicine",
+      "slug": "fellowship-in-restorative-reproductive-medicine"
+    }
+  ],
+  "fellowship-in-fetal-doppler-studies": [
+    {
+      "title": "Fellowship in fetal growth restriction",
+      "slug": "fellowship-in-fetal-growth-restriction"
+    },
+    {
+      "title": "Fellowship in fetal medicine",
+      "slug": "fellowship-in-fetal-medicine"
+    }
+  ],
+  "fellowship-in-fetal-echocardiography": [
+    {
+      "title": "Fellowship in fetal medicine",
+      "slug": "fellowship-in-fetal-medicine"
+    },
+    {
+      "title": "Fellowship in pediatric echocardiography",
+      "slug": "fellowship-in-pediatric-echocardiography"
+    }
+  ],
+  "fellowship-in-fetal-growth-restriction": [
+    {
+      "title": "Fellowship in fetal doppler studies",
+      "slug": "fellowship-in-fetal-doppler-studies"
+    },
+    {
+      "title": "Fellowship in maternal and fetal medicine",
+      "slug": "fellowship-in-maternal-fetal-medicine"
+    }
+  ],
+  "fellowship-in-fetal-medicine": [
+    {
+      "title": "Fellowship in fetal doppler studies",
+      "slug": "fellowship-in-fetal-doppler-studies"
+    },
+    {
+      "title": "Fellowship in fetal echocardiography",
+      "slug": "fellowship-in-fetal-echocardiography"
+    }
+  ],
+  "fellowship-in-fetal-radiology": [
+    {
+      "title": "Fellowship in advanced fetal imaging",
+      "slug": "fellowship-in-advanced-fetal-imaging"
+    },
+    {
+      "title": "Fellowship in radiology",
+      "slug": "fellowship-in-radiology"
+    }
+  ],
+  "fellowship-in-first-trimester-screening": [
+    {
+      "title": "Fellowship in prenatal screening and diagnosis",
+      "slug": "fellowship-in-prenatal-screening-and-diagnosis"
+    },
+    {
+      "title": "Fellowship in genetic disorders in pregnancy",
+      "slug": "fellowship-in-genetic-disorders-in-pregnancy"
+    }
+  ],
+  "fellowship-in-functional-endoscopic-sinus-surgery-fess": [
+    {
+      "title": "Fellowship in rhinology",
+      "slug": "fellowship-in-rhinology"
+    },
+    {
+      "title": "Fellowship in head & neck surgery",
+      "slug": "fellowship-in-head-neck-surgery"
+    }
+  ],
+  "fellowship-in-gastroenterology": [
+    {
+      "title": "Certificate in gastroenterology",
+      "slug": "certificate-in-gastroenterology"
+    },
+    {
+      "title": "Fellowship in pediatric gastroenterology",
+      "slug": "fellowship-in-pediatric-gastroenterology"
+    }
+  ],
+  "fellowship-in-gastrointestinal-gi-surgery": [
+    {
+      "title": "Fellowship in bariatric surgery",
+      "slug": "fellowship-in-bariatric-surgery"
+    },
+    {
+      "title": "Fellowship in hepatobiliary",
+      "slug": "fellowship-in-hepatobiliary"
+    }
+  ],
+  "fellowship-in-gastrointestinal-and-liver-pathology": [
+    {
+      "title": "Fellowship in hepatology",
+      "slug": "fellowship-in-hepatology"
+    },
+    {
+      "title": "Fellowship in histopathology",
+      "slug": "fellowship-in-histopathology"
+    }
+  ],
+  "fellowship-in-gastrointestinal-endoscopy": [
+    {
+      "title": "Fellowship in GI endoscopy",
+      "slug": "fellowship-in-gi-endoscopy"
+    },
+    {
+      "title": "Fellowship in therapeutic endo in GI surgery",
+      "slug": "fellowship-in-therapeutic-endo-in-gi-surgery"
+    }
+  ],
+  "fellowship-in-gastrointestinal-oncology": [
+    {
+      "title": "Fellowship in medical oncology",
+      "slug": "fellowship-in-medical-oncology"
+    },
+    {
+      "title": "Fellowship in skin cancer medical oncology",
+      "slug": "fellowship-in-skin-cancer-medical-oncology"
+    }
+  ],
+  "fellowship-in-gastrointestinal-surgery": [
+    {
+      "title": "Fellowship in minimal invasive proctology",
+      "slug": "fellowship-in-minimal-invasive-proctology"
+    },
+    {
+      "title": "Fellowship in therapeutic endo in GI surgery",
+      "slug": "fellowship-in-therapeutic-endo-in-gi-surgery"
+    }
+  ],
+  "fellowship-in-general-medicine": [
+    {
+      "title": "PG Diploma in general medicine",
+      "slug": "pg-diploma-in-general-medicine"
+    },
+    {
+      "title": "Fellowship in general surgery",
+      "slug": "fellowship-in-general-surgery"
+    }
+  ],
+  "fellowship-in-general-surgery": [
+    {
+      "title": "Fellowship in laparoscopic surgery",
+      "slug": "fellowship-in-laparoscopic-surgery"
+    },
+    {
+      "title": "Fellowship in general medicine",
+      "slug": "fellowship-in-general-medicine"
+    }
+  ],
+  "fellowship-in-genetic-counselling-in-oncology": [
+    {
+      "title": "Fellowship in cancer genetics",
+      "slug": "fellowship-in-cancer-genetics"
+    },
+    {
+      "title": "Fellowship in hereditary cancer syndromes",
+      "slug": "fellowship-in-hereditary-cancer-syndromes"
+    }
+  ],
+  "fellowship-in-genetic-disorders-in-pregnancy": [
+    {
+      "title": "Fellowship in prenatal diagnosis",
+      "slug": "fellowship-in-prenatal-diagnosis"
+    },
+    {
+      "title": "Fellowship in reproductive genetics",
+      "slug": "fellowship-in-reproductive-genetics"
+    }
+  ],
+  "fellowship-in-genitourinary-medical-oncology": [
+    {
+      "title": "Fellowship in urologic oncology",
+      "slug": "fellowship-in-urologic-oncology"
+    },
+    {
+      "title": "Fellowship in gastrointestinal oncology",
+      "slug": "fellowship-in-gastrointestinal-oncology"
+    }
+  ],
+  "fellowship-in-geriatric-cardiology": [
+    {
+      "title": "Fellowship in advanced cardiology",
+      "slug": "fellowship-in-advanced-cardiology"
+    },
+    {
+      "title": "Fellowship in autoimmune cardiovascular disease",
+      "slug": "fellowship-in-autoimmune-cardiovascular-diseases"
+    }
+  ],
+  "fellowship-in-geriatric-medicine": [
+    {
+      "title": "Fellowship in geriatric oncology",
+      "slug": "fellowship-in-geriatric-oncology"
+    },
+    {
+      "title": "Fellowship in geriatric psychiatry",
+      "slug": "fellowship-in-geriatric-psychiatry"
+    }
+  ],
+  "fellowship-in-geriatric-oncology": [
+    {
+      "title": "Fellowship in geriatric medicine",
+      "slug": "fellowship-in-geriatric-medicine"
+    },
+    {
+      "title": "PG Diploma in geriatric medicine",
+      "slug": "pg-diploma-in-geriatric-medicine"
+    }
+  ],
+  "fellowship-in-geriatric-psychiatry": [
+    {
+      "title": "Fellowship in psychiatry medicine",
+      "slug": "fellowship-in-psychiatry-medicine"
+    },
+    {
+      "title": "Fellowship in geriatric medicine",
+      "slug": "fellowship-in-geriatric-medicine"
+    }
+  ],
+  "fellowship-in-gestational-diabetes-management": [
+    {
+      "title": "Fellowship in diabetes mellitus",
+      "slug": "fellowship-in-diabetes-mellitus"
+    },
+    {
+      "title": "Fellowship in maternal metabolic medicine",
+      "slug": "fellowship-in-maternal-metabolic-medicine"
+    }
+  ],
+  "fellowship-in-gi-endoscopy": [
+    {
+      "title": "Fellowship in gastrointestinal endoscopy",
+      "slug": "fellowship-in-gastrointestinal-endoscopy"
+    },
+    {
+      "title": "Fellowship in endoscopy",
+      "slug": "fellowship-in-endoscopy"
+    }
+  ],
+  "fellowship-in-growth-department-and-behaviour": [
+    {
+      "title": "Fellowship in pediatrics",
+      "slug": "fellowship-in-pediatrics"
+    },
+    {
+      "title": "Fellowship in paediatric psychology",
+      "slug": "fellowship-in-paediatric-psychology"
+    }
+  ],
+  "fellowship-in-gynae-endoscopy": [
+    {
+      "title": "Fellowship in hysteroscopy",
+      "slug": "fellowship-in-hysteroscopy"
+    },
+    {
+      "title": "Fellowship in minimally invasive gynecologic surgery",
+      "slug": "fellowship-in-minimally-invasive-gynecologic-surgery"
+    }
+  ],
+  "fellowship-in-gynaecological-ultrasound": [
+    {
+      "title": "Fellowship in advanced ultrasound in obstetrics and gynaecology",
+      "slug": "fellowship-in-advanced-ultrasound-in-obstetrics-gynaecology"
+    },
+    {
+      "title": "Fellowship in clinical obstetrics ultrasound",
+      "slug": "fellowship-in-clinical-obstetric-ultrasound"
+    }
+  ],
+  "fellowship-in-gynecologic-oncology": [
+    {
+      "title": "Fellowship in oncogynecology",
+      "slug": "fellowship-in-oncogynecology"
+    },
+    {
+      "title": "Fellowship in cervical cancer",
+      "slug": "fellowship-in-cervical-cancer"
+    }
+  ],
+  "fellowship-in-gynecologic-pathology": [
+    {
+      "title": "Fellowship in pathology",
+      "slug": "fellowship-in-pathology"
+    },
+    {
+      "title": "Fellowship in oncopathology",
+      "slug": "fellowship-in-oncopathology"
+    }
+  ],
+  "fellowship-in-gynecological-endocrinology": [
+    {
+      "title": "Fellowship in reproductive endocrinology",
+      "slug": "fellowship-in-reproductive-endocrinology"
+    },
+    {
+      "title": "Fellowship in hormonal disorders in women",
+      "slug": "fellowship-in-hormonal-disorders-in-women"
+    }
+  ],
+  "fellowship-in-gynecological-medical-disorders": [
+    {
+      "title": "Fellowship in medical complications of pregnancy",
+      "slug": "fellowship-in-medical-complications-of-pregnancy"
+    },
+    {
+      "title": "Fellowship in clinical gynaecology",
+      "slug": "fellowship-in-clinical-gynaecology"
+    }
+  ],
+  "fellowship-in-hand-surgery": [
+    {
+      "title": "Fellowship in orthopedic surgery",
+      "slug": "fellowship-in-orthopedic-surgery"
+    },
+    {
+      "title": "Fellowship in plastic surgery",
+      "slug": "fellowship-in-plastic-surgery"
+    }
+  ],
+  "fellowship-in-head-neck-surgery": [
+    {
+      "title": "Fellowship in head and neck oncosurgery",
+      "slug": "fellowship-in-head-and-neck-oncosurgery"
+    },
+    {
+      "title": "Fellowship in functional endoscopic sinus surgery",
+      "slug": "fellowship-in-functional-endoscopic-sinus-surgery-fess"
+    }
+  ],
+  "fellowship-in-head-and-neck-oncosurgery": [
+    {
+      "title": "Fellowship in head & neck surgery",
+      "slug": "fellowship-in-head-neck-surgery"
+    },
+    {
+      "title": "Fellowship in oncosurgery",
+      "slug": "fellowship-in-oncosurgery"
+    }
+  ],
+  "fellowship-in-heart-failure-management": [
+    {
+      "title": "Fellowship in hypertension management",
+      "slug": "fellowship-in-hypertension-management"
+    },
+    {
+      "title": "Fellowship in cardiac amyloidosis",
+      "slug": "fellowship-in-cardiac-amyloidosis"
+    }
+  ],
+  "fellowship-in-heart-rhythm-disorders": [
+    {
+      "title": "Fellowship in cardiac arrhythmia management",
+      "slug": "fellowship-in-cardiac-arrhythmia-management"
+    },
+    {
+      "title": "Fellowship in cardiac electrophysiology",
+      "slug": "fellowship-in-cardiac-electrophysiology"
+    }
+  ],
+  "fellowship-in-hemato-oncology": [
+    {
+      "title": "Fellowship in bone marrow transplant",
+      "slug": "fellowship-in-bone-marrow-transplant"
+    },
+    {
+      "title": "Fellowship in lymphoma management",
+      "slug": "fellowship-in-lymphoma-management"
+    }
+  ],
+  "fellowship-in-hematology": [
+    {
+      "title": "Fellowship in hematopathology",
+      "slug": "fellowship-in-hematopathology"
+    },
+    {
+      "title": "Fellowship in pediatric hematology",
+      "slug": "fellowship-in-pediatric-hematology"
+    }
+  ],
+  "fellowship-in-hematopathology": [
+    {
+      "title": "Fellowship in hematology",
+      "slug": "fellowship-in-hematology"
+    },
+    {
+      "title": "Fellowship in lymphoma pathology",
+      "slug": "fellowship-in-lymphoma-pathology"
+    }
+  ],
+  "fellowship-in-hepatobiliary": [
+    {
+      "title": "Fellowship in hepatology",
+      "slug": "fellowship-in-hepatology"
+    },
+    {
+      "title": "Fellowship in gastrointestinal GI surgery",
+      "slug": "fellowship-in-gastrointestinal-gi-surgery"
+    }
+  ],
+  "fellowship-in-hepatology": [
+    {
+      "title": "Fellowship in hepatobiliary",
+      "slug": "fellowship-in-hepatobiliary"
+    },
+    {
+      "title": "Fellowship in gastrointestinal and liver pathology",
+      "slug": "fellowship-in-gastrointestinal-and-liver-pathology"
+    }
+  ],
+  "fellowship-in-hereditary-cancer-syndromes": [
+    {
+      "title": "Fellowship in genetic counselling in oncology",
+      "slug": "fellowship-in-genetic-counselling-in-oncology"
+    },
+    {
+      "title": "Fellowship in cancer risk assessment",
+      "slug": "fellowship-in-cancer-risk-assessment"
+    }
+  ],
+  "fellowship-in-high-risk-pregnancy": [
+    {
+      "title": "Fellowship in cardiovascular medicine in pregnancy",
+      "slug": "fellowship-in-cardiovascular-medicine-in-pregnancy"
+    },
+    {
+      "title": "Fellowship in maternal immunology",
+      "slug": "fellowship-in-maternal-immunology"
+    }
+  ],
+  "fellowship-in-histopathology": [
+    {
+      "title": "Fellowship in dermatopathology",
+      "slug": "fellowship-in-dermatopathology"
+    },
+    {
+      "title": "Fellowship in gastrointestinal and liver pathology",
+      "slug": "fellowship-in-gastrointestinal-and-liver-pathology"
+    }
+  ],
+  "fellowship-in-holter-monitoring": [
+    {
+      "title": "Fellowship in ambulatory ECG monitoring",
+      "slug": "fellowship-in-ambulatory-ecg-monitoring"
+    },
+    {
+      "title": "Fellowship in remote cardiac monitoring",
+      "slug": "fellowship-in-remote-cardiac-monitoring"
+    }
+  ],
+  "fellowship-in-hormonal-disorders-in-women": [
+    {
+      "title": "Fellowship in gynaecological endocrinology",
+      "slug": "fellowship-in-gynecological-endocrinology"
+    },
+    {
+      "title": "Fellowship in hyperandrogenism management",
+      "slug": "fellowship-in-hyperandrogenism-management"
+    }
+  ],
+  "fellowship-in-hormone-replacement-therapy": [
+    {
+      "title": "Fellowship in menopause medicine",
+      "slug": "fellowship-in-menopause-medicine"
+    },
+    {
+      "title": "Fellowship in premature ovarian insufficiency",
+      "slug": "fellowship-in-premature-ovarian-insufficiency"
+    }
+  ],
+  "fellowship-in-hospital-management": [
+    {
+      "title": "PG Diploma in hospital management",
+      "slug": "pg-diploma-in-hospital-management"
+    },
+    {
+      "title": "Fellowship in social preventive medicine",
+      "slug": "fellowship-in-social-preventive-medicine"
+    }
+  ],
+  "fellowship-in-hyperandrogenism-management": [
+    {
+      "title": "Fellowship in PCOS management",
+      "slug": "fellowship-in-pcos-management"
+    },
+    {
+      "title": "Fellowship in hormonal disorders in women",
+      "slug": "fellowship-in-hormonal-disorders-in-women"
+    }
+  ],
+  "fellowship-in-hypertension-management": [
+    {
+      "title": "Fellowship in cardiovascular risk management",
+      "slug": "fellowship-in-cardiovascular-risk-management"
+    },
+    {
+      "title": "Fellowship in heart failure management",
+      "slug": "fellowship-in-heart-failure-management"
+    }
+  ],
+  "fellowship-in-hypertensive-disorders-of-pregnancy": [
+    {
+      "title": "Fellowship in cardio obstetrics",
+      "slug": "fellowship-in-cardio-obstetrics"
+    },
+    {
+      "title": "Fellowship in medical disorders in pregnancy",
+      "slug": "fellowship-in-medical-disorders-in-pregnancy"
+    }
+  ],
+  "fellowship-in-hysteroscopy": [
+    {
+      "title": "Fellowship in laparoscopy and hysteroscopy",
+      "slug": "fellowship-in-laparoscopy-and-hysteroscopy"
+    },
+    {
+      "title": "Fellowship in gynae endoscopy",
+      "slug": "fellowship-in-gynae-endoscopy"
+    }
+  ],
+  "fellowship-in-image-guided-radiation-therapy-igrt": [
+    {
+      "title": "Fellowship in radiation treatment planning",
+      "slug": "fellowship-in-radiation-treatment-planning"
+    },
+    {
+      "title": "Fellowship in advanced radiation oncology",
+      "slug": "fellowship-in-advanced-radiation-oncology"
+    }
+  ],
+  "fellowship-in-immune-checkpoint-inhibitors": [
+    {
+      "title": "Fellowship in cancer immunotherapy",
+      "slug": "fellowship-in-cancer-immunotherapy"
+    },
+    {
+      "title": "Fellowship in tumour immunology",
+      "slug": "fellowship-in-tumour-immunology"
+    }
+  ],
+  "fellowship-in-immunohistochemistry": [
+    {
+      "title": "Fellowship in cytopathology",
+      "slug": "fellowship-in-cytopathology"
+    },
+    {
+      "title": "PG Diploma in pathology",
+      "slug": "pg-diploma-in-pathology"
+    }
+  ],
+  "fellowship-in-implantology": [
+    {
+      "title": "Fellowship in oral implantology",
+      "slug": "fellowship-in-oral-implantology"
+    },
+    {
+      "title": "PG Diploma in oral implantology",
+      "slug": "pg-diploma-in-oral-implantology"
+    }
+  ],
+  "fellowship-in-infectious-diseases": [
+    {
+      "title": "PG Diploma in infectious diseases",
+      "slug": "pg-diploma-in-infectious-diseases"
+    },
+    {
+      "title": "Fellowship in tuberculosis",
+      "slug": "fellowship-in-tuberculosis"
+    }
+  ],
+  "fellowship-in-infertility-management": [
+    {
+      "title": "PG Diploma in infertility management",
+      "slug": "pg-diploma-in-infertility-management"
+    },
+    {
+      "title": "Fellowship in restorative reproductive medicine",
+      "slug": "fellowship-in-restorative-reproductive-medicine"
+    }
+  ],
+  "fellowship-in-intensity-modulated-radiation-therapy-imrt": [
+    {
+      "title": "Fellowship in image guided radiation therapy",
+      "slug": "fellowship-in-image-guided-radiation-therapy-igrt"
+    },
+    {
+      "title": "Fellowship in proton beam therapy",
+      "slug": "fellowship-in-proton-beam-therapy"
+    }
+  ],
+  "fellowship-in-internal-medicine": [
+    {
+      "title": "PG Diploma in internal medicine",
+      "slug": "pg-diploma-in-internal-medicine"
+    },
+    {
+      "title": "Certificate in internal medicine",
+      "slug": "certificate-in-internal-medicine"
+    }
+  ],
+  "fellowship-in-interventional-cardiology": [
+    {
+      "title": "Fellowship in complex coronary intervention",
+      "slug": "fellowship-in-complex-coronary-interventions"
+    },
+    {
+      "title": "Fellowship in TAVI",
+      "slug": "fellowship-in-transcatheter-aortic-valve-implantation-tavi"
+    }
+  ],
+  "fellowship-in-interventional-neurology": [
+    {
+      "title": "Fellowship in neuroradiology",
+      "slug": "fellowship-in-neuroradiology"
+    },
+    {
+      "title": "PG Diploma in clinical neurology",
+      "slug": "pg-diploma-in-clinical-neurology"
+    }
+  ],
+  "fellowship-in-interventional-pain-management": [
+    {
+      "title": "Fellowship in trauma pain management",
+      "slug": "fellowship-in-trauma-pain-management"
+    },
+    {
+      "title": "Certificate in pain management",
+      "slug": "certificate-in-pain-management"
+    }
+  ],
+  "fellowship-in-interventional-pulmonology": [
+    {
+      "title": "Fellowship in thoracic surgery",
+      "slug": "fellowship-in-thoracic-surgery"
+    },
+    {
+      "title": "Fellowship in pulmonology medicine",
+      "slug": "fellowship-in-pulmonology-medicine"
+    }
+  ],
+  "fellowship-in-interventional-radiology": [
+    {
+      "title": "Fellowship in peripheral vascular intervention",
+      "slug": "fellowship-in-peripheral-vascular-interventions"
+    },
+    {
+      "title": "Fellowship in fetal radiology",
+      "slug": "fellowship-in-fetal-radiology"
+    }
+  ],
+  "fellowship-in-ivf-management": [
+    {
+      "title": "Fellowship in assisted reproductive technology (ART)",
+      "slug": "fellowship-in-assisted-reproductive-technology-art"
+    },
+    {
+      "title": "Fellowship in fertility preservation",
+      "slug": "fellowship-in-fertility-preservation"
+    }
+  ],
+  "fellowship-in-joint-replacement": [
+    {
+      "title": "Fellowship in arthroplasty",
+      "slug": "fellowship-in-arthroplasty"
+    },
+    {
+      "title": "Fellowship in orthopedic",
+      "slug": "fellowship-in-orthopedic"
+    }
+  ],
+  "fellowship-in-laparoscopic-hernia-surgery": [
+    {
+      "title": "Fellowship in abdominal wall reconstruction",
+      "slug": "fellowship-in-abdominal-wall-reconstruction"
+    },
+    {
+      "title": "Certificate in hernia",
+      "slug": "certificate-in-hernia"
+    }
+  ],
+  "fellowship-in-laparoscopic-surgery": [
+    {
+      "title": "Fellowship in laparoscopy",
+      "slug": "fellowship-in-laparoscopy"
+    },
+    {
+      "title": "Fellowship in general surgery",
+      "slug": "fellowship-in-general-surgery"
+    }
+  ],
+  "fellowship-in-laparoscopy": [
+    {
+      "title": "Fellowship in minimally invasive surgery",
+      "slug": "fellowship-in-minimally-invasive-surgery"
+    },
+    {
+      "title": "Fellowship in laparoscopy and hysteroscopy",
+      "slug": "fellowship-in-laparoscopy-and-hysteroscopy"
+    }
+  ],
+  "fellowship-in-laparoscopy-and-hysteroscopy": [
+    {
+      "title": "Fellowship in hysteroscopy",
+      "slug": "fellowship-in-hysteroscopy"
+    },
+    {
+      "title": "Fellowship in laparoscopy",
+      "slug": "fellowship-in-laparoscopy"
+    }
+  ],
+  "fellowship-in-laryngology": [
+    {
+      "title": "Fellowship in otorhinolaryngology (ENT)",
+      "slug": "fellowship-in-ent-otorhinolaryngology"
+    },
+    {
+      "title": "Fellowship in otology",
+      "slug": "fellowship-in-otology"
+    }
+  ],
+  "fellowship-in-laser-cosmetic-dentistry": [
+    {
+      "title": "Fellowship in aesthetic dentistry",
+      "slug": "fellowship-in-aesthetic-dentistry"
+    },
+    {
+      "title": "Fellowship in aesthetic dentistry surgery",
+      "slug": "fellowship-in-aesthetic-dentistry-surgery"
+    }
+  ],
+  "fellowship-in-leukemia": [
+    {
+      "title": "Fellowship in multiple myeloma",
+      "slug": "fellowship-in-multiple-myeloma"
+    },
+    {
+      "title": "Fellowship in myeloproliferative neoplasms",
+      "slug": "fellowship-in-myeloproliferative-neoplasms"
+    }
+  ],
+  "fellowship-in-lifestyle-cardiology": [
+    {
+      "title": "Fellowship in cardiac rehabilitation",
+      "slug": "fellowship-in-cardiac-rehabilitation"
+    },
+    {
+      "title": "Fellowship in preventive cardiology",
+      "slug": "fellowship-in-preventive-cardiology"
+    }
+  ],
+  "fellowship-in-lipidology": [
+    {
+      "title": "Fellowship in cardiometabolic medicine",
+      "slug": "fellowship-in-cardiometabolic-medicine"
+    },
+    {
+      "title": "Fellowship in cardio diabetology",
+      "slug": "fellowship-in-cardio-diabetology"
+    }
+  ],
+  "fellowship-in-liposuction": [
+    {
+      "title": "Fellowship in cosmetic gynecology",
+      "slug": "fellowship-in-cosmetic-gynecology"
+    },
+    {
+      "title": "Fellowship in dermatosurgery",
+      "slug": "fellowship-in-dermatosurgery"
+    }
+  ],
+  "fellowship-in-lung-medical-oncology": [
+    {
+      "title": "Fellowship in thoracic oncology",
+      "slug": "fellowship-in-thoracic-oncology"
+    },
+    {
+      "title": "Fellowship in pulmonary medicine",
+      "slug": "fellowship-in-pulmonary-medicine"
+    }
+  ],
+  "fellowship-in-lymphoma-management": [
+    {
+      "title": "Fellowship in lymphoma pathology",
+      "slug": "fellowship-in-lymphoma-pathology"
+    },
+    {
+      "title": "Fellowship in hemato oncology",
+      "slug": "fellowship-in-hemato-oncology"
+    }
+  ],
+  "fellowship-in-lymphoma-pathology": [
+    {
+      "title": "Fellowship in hematopathology",
+      "slug": "fellowship-in-hematopathology"
+    },
+    {
+      "title": "Fellowship in lymphoma management",
+      "slug": "fellowship-in-lymphoma-management"
+    }
+  ],
+  "fellowship-in-male-female-infertility": [
+    {
+      "title": "Fellowship in andrology",
+      "slug": "fellowship-in-andrology"
+    },
+    {
+      "title": "PG Diploma in infertility management",
+      "slug": "pg-diploma-in-infertility-management"
+    }
+  ],
+  "fellowship-in-maternal-fetal-medicine": [
+    {
+      "title": "Fellowship in maternal immunology",
+      "slug": "fellowship-in-maternal-immunology"
+    },
+    {
+      "title": "Fellowship in fetal growth restriction",
+      "slug": "fellowship-in-fetal-growth-restriction"
+    }
+  ],
+  "fellowship-in-maternal-critical-care": [
+    {
+      "title": "Fellowship in maternal sepsis management",
+      "slug": "fellowship-in-maternal-sepsis-management"
+    },
+    {
+      "title": "Certificate in critical care",
+      "slug": "certificate-in-critical-care"
+    }
+  ],
+  "fellowship-in-maternal-immunology": [
+    {
+      "title": "Fellowship in maternal and fetal medicine",
+      "slug": "fellowship-in-maternal-fetal-medicine"
+    },
+    {
+      "title": "Fellowship in high risk pregnancy",
+      "slug": "fellowship-in-high-risk-pregnancy"
+    }
+  ],
+  "fellowship-in-maternal-metabolic-medicine": [
+    {
+      "title": "Fellowship in diabetes and metabolic disorders in pregnancy",
+      "slug": "fellowship-in-diabetes-and-metabolic-disorders-in-pregnancy"
+    },
+    {
+      "title": "Fellowship in obesity management in pregnancy",
+      "slug": "fellowship-in-obesity-management-in-pregnancy"
+    }
+  ],
+  "fellowship-in-maternal-nutrition": [
+    {
+      "title": "Fellowship in nutrition in pregnancy",
+      "slug": "fellowship-in-nutrition-in-pregnancy"
+    },
+    {
+      "title": "Fellowship in anaemia in pregnancy",
+      "slug": "fellowship-in-anaemia-in-pregnancy"
+    }
+  ],
+  "fellowship-in-maternal-sepsis-management": [
+    {
+      "title": "Fellowship in maternal critical care",
+      "slug": "fellowship-in-maternal-critical-care"
+    },
+    {
+      "title": "Fellowship in pregnancy related infections",
+      "slug": "fellowship-in-pregnancy-related-infections"
+    }
+  ],
+  "fellowship-in-maternal-vaccination-and-immunization": [
+    {
+      "title": "Certificate in vaccine administration",
+      "slug": "certificate-in-vaccine-administration"
+    },
+    {
+      "title": "Fellowship in obstetrics infectious disease",
+      "slug": "fellowship-in-obstetric-infectious-diseases"
+    }
+  ],
+  "fellowship-in-maxillofacial-radiology": [
+    {
+      "title": "Fellowship in oral radiology",
+      "slug": "fellowship-in-oral-radiology"
+    },
+    {
+      "title": "Fellowship in oral oncology",
+      "slug": "fellowship-in-oral-oncology"
+    }
+  ],
+  "fellowship-in-maxillofacial-surgery": [
+    {
+      "title": "Fellowship in oral and maxillofacial surgery",
+      "slug": "fellowship-in-oral-and-maxillofacial-surgery"
+    },
+    {
+      "title": "Fellowship in orthognathic surgery",
+      "slug": "fellowship-in-orthognathic-surgery"
+    }
+  ],
+  "fellowship-in-medical-complications-of-pregnancy": [
+    {
+      "title": "Fellowship in obstetrics medicine",
+      "slug": "fellowship-in-obstetrics-medicine"
+    },
+    {
+      "title": "Fellowship in gynecological medical disorders",
+      "slug": "fellowship-in-gynecological-medical-disorders"
+    }
+  ],
+  "fellowship-in-medical-disorders-in-pregnancy": [
+    {
+      "title": "Fellowship in obstetrics medicine",
+      "slug": "fellowship-in-obstetrics-medicine"
+    },
+    {
+      "title": "Fellowship in hypertensive disorders of pregnancy",
+      "slug": "fellowship-in-hypertensive-disorders-of-pregnancy"
+    }
+  ],
+  "fellowship-in-medical-oncology": [
+    {
+      "title": "Fellowship in gastrointestinal oncology",
+      "slug": "fellowship-in-gastrointestinal-oncology"
+    },
+    {
+      "title": "Fellowship in genitourinary medical oncology",
+      "slug": "fellowship-in-genitourinary-medical-oncology"
+    }
+  ],
+  "fellowship-in-menopause-management": [
+    {
+      "title": "Fellowship in perimenopause management",
+      "slug": "fellowship-in-perimenopause-management"
+    },
+    {
+      "title": "Fellowship in hormone replacement therapy",
+      "slug": "fellowship-in-hormone-replacement-therapy"
+    }
+  ],
+  "fellowship-in-menopause-medicine": [
+    {
+      "title": "Fellowship in postmenopausal health",
+      "slug": "fellowship-in-postmenopausal-health"
+    },
+    {
+      "title": "Fellowship in hormone replacement therapy",
+      "slug": "fellowship-in-hormone-replacement-therapy"
+    }
+  ],
+  "fellowship-in-menstrual-disorder": [
+    {
+      "title": "Fellowship in abnormal uterine bleeding",
+      "slug": "fellowship-in-abnormal-uterine-bleeding"
+    },
+    {
+      "title": "Fellowship in amenorrhea and oligomenorrhea",
+      "slug": "fellowship-in-amenorrhea-and-oligomenorrhea"
+    }
+  ],
+  "fellowship-in-metastatic-brain-tumour-management": [
+    {
+      "title": "Fellowship in brain tumour medicine",
+      "slug": "fellowship-in-brain-tumour-medicine"
+    },
+    {
+      "title": "Fellowship in stereotactic radiosurgery",
+      "slug": "fellowship-in-stereotactic-radiosurgery"
+    }
+  ],
+  "fellowship-in-midlife-womens-health": [
+    {
+      "title": "Fellowship in osteoporosis in women",
+      "slug": "fellowship-in-osteoporosis-in-women"
+    },
+    {
+      "title": "Fellowship in women's preventive healthcare",
+      "slug": "fellowship-in-womens-preventive-healthcare"
+    }
+  ],
+  "fellowship-in-minimal-access-surgery": [
+    {
+      "title": "Fellowship in minimally invasive surgery",
+      "slug": "fellowship-in-minimally-invasive-surgery"
+    },
+    {
+      "title": "Fellowship in bariatric surgery",
+      "slug": "fellowship-in-bariatric-surgery"
+    }
+  ],
+  "fellowship-in-minimal-invasive-proctology": [
+    {
+      "title": "Fellowship in anorectal plus laser proctology",
+      "slug": "fellowship-in-anorectal-plus-laser-proctology"
+    },
+    {
+      "title": "Fellowship in colorectal surgery",
+      "slug": "fellowship-in-colorectal-surgery"
+    }
+  ],
+  "fellowship-in-minimally-invasive-cardiac-surgery": [
+    {
+      "title": "Fellowship in cardiac surgery",
+      "slug": "fellowship-in-cardiac-surgery"
+    },
+    {
+      "title": "Fellowship in pediatric cardiac surgery",
+      "slug": "fellowship-in-pediatric-cardiac-surgery"
+    }
+  ],
+  "fellowship-in-minimally-invasive-gynecologic-surgery": [
+    {
+      "title": "Fellowship in gynae endoscopy",
+      "slug": "fellowship-in-gynae-endoscopy"
+    },
+    {
+      "title": "Fellowship in robotic gynaecologic surgery",
+      "slug": "fellowship-in-robotic-gynecologic-surgery"
+    }
+  ],
+  "fellowship-in-minimally-invasive-surgery": [
+    {
+      "title": "Fellowship in minimal access surgery",
+      "slug": "fellowship-in-minimal-access-surgery"
+    },
+    {
+      "title": "Fellowship in laparoscopic surgery",
+      "slug": "fellowship-in-laparoscopic-surgery"
+    }
+  ],
+  "fellowship-in-molecular-genetics": [
+    {
+      "title": "Fellowship in clinical genetics",
+      "slug": "fellowship-in-clinical-genetics"
+    },
+    {
+      "title": "Fellowship in molecular oncology",
+      "slug": "fellowship-in-molecular-oncology"
+    }
+  ],
+  "fellowship-in-molecular-hematology": [
+    {
+      "title": "Fellowship in hematology",
+      "slug": "fellowship-in-hematology"
+    },
+    {
+      "title": "Fellowship in molecular oncology",
+      "slug": "fellowship-in-molecular-oncology"
+    }
+  ],
+  "fellowship-in-molecular-imaging-in-oncology": [
+    {
+      "title": "Fellowship in theranostics",
+      "slug": "fellowship-in-theranostics"
+    },
+    {
+      "title": "Fellowship in nuclear medicine oncology",
+      "slug": "fellowship-in-nuclear-medicine-oncology"
+    }
+  ],
+  "fellowship-in-molecular-neuro-oncology": [
+    {
+      "title": "Fellowship in clinical neuro oncology",
+      "slug": "fellowship-in-clinical-neuro-oncology"
+    },
+    {
+      "title": "Fellowship in molecular pathology",
+      "slug": "fellowship-in-molecular-pathology"
+    }
+  ],
+  "fellowship-in-molecular-oncology": [
+    {
+      "title": "Fellowship in molecular genetics",
+      "slug": "fellowship-in-molecular-genetics"
+    },
+    {
+      "title": "Fellowship in molecular hematology",
+      "slug": "fellowship-in-molecular-hematology"
+    }
+  ],
+  "fellowship-in-molecular-pathology": [
+    {
+      "title": "Fellowship in cancer biomarker testing",
+      "slug": "fellowship-in-cancer-biomarker-testing"
+    },
+    {
+      "title": "Fellowship in molecular neuro oncology",
+      "slug": "fellowship-in-molecular-neuro-oncology"
+    }
+  ],
+  "fellowship-in-molecularly-targeted-therapy": [
+    {
+      "title": "Fellowship in targeted cancer therapy",
+      "slug": "fellowship-in-targeted-cancer-therapy"
+    },
+    {
+      "title": "Fellowship in antibody based cancer treatment",
+      "slug": "fellowship-in-antibody-based-cancer-treatment"
+    }
+  ],
+  "fellowship-in-movement-disorders": [
+    {
+      "title": "Fellowship in interventional neurology",
+      "slug": "fellowship-in-interventional-neurology"
+    },
+    {
+      "title": "Fellowship in clinical neurophysiology",
+      "slug": "fellowship-in-clinical-neurophysiology"
+    }
+  ],
+  "fellowship-in-multiple-myeloma": [
+    {
+      "title": "Fellowship in leukemia",
+      "slug": "fellowship-in-leukemia"
+    },
+    {
+      "title": "Fellowship in myelodysplastic syndromes",
+      "slug": "fellowship-in-myelodysplastic-syndromes"
+    }
+  ],
+  "fellowship-in-multiple-pregnancy-management": [
+    {
+      "title": "Fellowship in ultrasound in high risk pregnancy",
+      "slug": "fellowship-in-ultrasound-in-high-risk-pregnancy"
+    },
+    {
+      "title": "Fellowship in anaemia in pregnancy",
+      "slug": "fellowship-in-anaemia-in-pregnancy"
+    }
+  ],
+  "fellowship-in-musculoskeletal": [
+    {
+      "title": "Fellowship in arthroscopy",
+      "slug": "fellowship-in-arthroscopy"
+    },
+    {
+      "title": "Certificate in rehabilitation therapy",
+      "slug": "certificate-in-rehabilitation-therapy"
+    }
+  ],
+  "fellowship-in-musculoskeletal-radiology": [
+    {
+      "title": "Fellowship in musculoskeletal ultrasound",
+      "slug": "fellowship-in-musculoskeletal-ultrasound"
+    },
+    {
+      "title": "PG Diploma in musculoskeletal ultrasound",
+      "slug": "pg-diploma-in-musculoskeletal-ultrasound"
+    }
+  ],
+  "fellowship-in-musculoskeletal-ultrasound": [
+    {
+      "title": "PG Diploma in musculoskeletal ultrasound",
+      "slug": "pg-diploma-in-musculoskeletal-ultrasound"
+    },
+    {
+      "title": "Fellowship in musculoskeletal radiology",
+      "slug": "fellowship-in-musculoskeletal-radiology"
+    }
+  ],
+  "fellowship-in-myelodysplastic-syndromes": [
+    {
+      "title": "Fellowship in myeloproliferative neoplasms",
+      "slug": "fellowship-in-myeloproliferative-neoplasms"
+    },
+    {
+      "title": "Fellowship in leukemia",
+      "slug": "fellowship-in-leukemia"
+    }
+  ],
+  "fellowship-in-myeloproliferative-neoplasms": [
+    {
+      "title": "Fellowship in myelodysplastic syndromes",
+      "slug": "fellowship-in-myelodysplastic-syndromes"
+    },
+    {
+      "title": "Fellowship in multiple myeloma",
+      "slug": "fellowship-in-multiple-myeloma"
+    }
+  ],
+  "fellowship-in-neonatal-cardiology": [
+    {
+      "title": "Fellowship in neonatology",
+      "slug": "fellowship-in-neonatology"
+    },
+    {
+      "title": "Fellowship in neonatal echocardiography",
+      "slug": "fellowship-in-neonatal-echocardiography"
+    }
+  ],
+  "fellowship-in-neonatal-echocardiography": [
+    {
+      "title": "Fellowship in pediatric echocardiography",
+      "slug": "fellowship-in-pediatric-echocardiography"
+    },
+    {
+      "title": "Fellowship in neonatal cardiology",
+      "slug": "fellowship-in-neonatal-cardiology"
+    }
+  ],
+  "fellowship-in-neonatal-surgery": [
+    {
+      "title": "Fellowship in pediatric surgery",
+      "slug": "fellowship-in-pediatric-surgery"
+    },
+    {
+      "title": "Fellowship in pediatric robotic surgery",
+      "slug": "fellowship-in-pediatric-robotic-surgery"
+    }
+  ],
+  "fellowship-in-neonatology": [
+    {
+      "title": "Fellowship in neonatal cardiology",
+      "slug": "fellowship-in-neonatal-cardiology"
+    },
+    {
+      "title": "Fellowship in neonatal care",
+      "slug": "fellowship-in-neontology"
+    }
+  ],
+  "fellowship-in-neontology": [
+    {
+      "title": "Fellowship in neonatology",
+      "slug": "fellowship-in-neonatology"
+    },
+    {
+      "title": "Fellowship in pediatric neonatology",
+      "slug": "fellowship-in-pediatrics-neonatology"
+    }
+  ],
+  "fellowship-in-nephrology": [
+    {
+      "title": "Fellowship in renal pathology",
+      "slug": "fellowship-in-renal-pathology"
+    },
+    {
+      "title": "Fellowship in pediatric nephrology",
+      "slug": "fellowship-in-pediatric-nephrology"
+    }
+  ],
+  "fellowship-in-neuro-oncology": [
+    {
+      "title": "Fellowship in brain tumour medicine",
+      "slug": "fellowship-in-brain-tumour-medicine"
+    },
+    {
+      "title": "Fellowship in neuro oncology imaging",
+      "slug": "fellowship-in-neuro-oncology-imaging"
+    }
+  ],
+  "fellowship-in-neuro-oncology-imaging": [
+    {
+      "title": "Fellowship in neuroradiology",
+      "slug": "fellowship-in-neuroradiology"
+    },
+    {
+      "title": "Fellowship in central nervous system oncology",
+      "slug": "fellowship-in-central-nervous-system-oncology"
+    }
+  ],
+  "fellowship-in-neuroendoscopy": [
+    {
+      "title": "Fellowship in neurosurgery",
+      "slug": "fellowship-in-neurosurgery"
+    },
+    {
+      "title": "Fellowship in endoscopic spine surgery",
+      "slug": "fellowship-in-endoscopic-spine-surgery"
+    }
+  ],
+  "fellowship-in-neurology": [
+    {
+      "title": "Fellowship in neurophysiology",
+      "slug": "fellowship-in-neurophysiology"
+    },
+    {
+      "title": "Fellowship in neuropathology",
+      "slug": "fellowship-in-neuropathology"
+    }
+  ],
+  "fellowship-in-neuropathology": [
+    {
+      "title": "Certificate in neuropathology",
+      "slug": "certificate-in-neuropathology"
+    },
+    {
+      "title": "Fellowship in neurology",
+      "slug": "fellowship-in-neurology"
+    }
+  ],
+  "fellowship-in-neurophysiology": [
+    {
+      "title": "Fellowship in clinical neurophysiology",
+      "slug": "fellowship-in-clinical-neurophysiology"
+    },
+    {
+      "title": "Fellowship in movement disorders",
+      "slug": "fellowship-in-movement-disorders"
+    }
+  ],
+  "fellowship-in-neuroradiology": [
+    {
+      "title": "Fellowship in neuro oncology imaging",
+      "slug": "fellowship-in-neuro-oncology-imaging"
+    },
+    {
+      "title": "Fellowship in interventional neurology",
+      "slug": "fellowship-in-interventional-neurology"
+    }
+  ],
+  "fellowship-in-neurosurgery": [
+    {
+      "title": "Fellowship in spine surgery",
+      "slug": "fellowship-in-spine-surgery"
+    },
+    {
+      "title": "Fellowship in neuroendoscopy",
+      "slug": "fellowship-in-neuroendoscopy"
+    }
+  ],
+  "fellowship-in-non-invasive-cardiology": [
+    {
+      "title": "Fellowship in ambulatory cardiology",
+      "slug": "fellowship-in-ambulatory-cardiology"
+    },
+    {
+      "title": "Certificate in clinical cardiology",
+      "slug": "certificate-in-clinical-cardiology"
+    }
+  ],
+  "fellowship-in-nuclear-cardiology": [
+    {
+      "title": "Fellowship in cardiovascular imaging",
+      "slug": "fellowship-in-cardiovascular-imaging"
+    },
+    {
+      "title": "Fellowship in PET CT imaging",
+      "slug": "fellowship-in-pet-ct-imaging"
+    }
+  ],
+  "fellowship-in-nuclear-medicine-oncology": [
+    {
+      "title": "Fellowship in theranostics",
+      "slug": "fellowship-in-theranostics"
+    },
+    {
+      "title": "Fellowship in PET CT imaging",
+      "slug": "fellowship-in-pet-ct-imaging"
+    }
+  ],
+  "fellowship-in-nutrition-and-dietetics": [
+    {
+      "title": "PG Diploma in nutrition and dietetics",
+      "slug": "pg-diploma-in-nutrition-and-dietetics"
+    },
+    {
+      "title": "Fellowship in nutrition in pregnancy",
+      "slug": "fellowship-in-nutrition-in-pregnancy"
+    }
+  ],
+  "fellowship-in-nutrition-in-pregnancy": [
+    {
+      "title": "Fellowship in maternal nutrition",
+      "slug": "fellowship-in-maternal-nutrition"
+    },
+    {
+      "title": "Fellowship in nutrition and dietetics",
+      "slug": "fellowship-in-nutrition-and-dietetics"
+    }
+  ],
+  "fellowship-in-obesity-management-in-pregnancy": [
+    {
+      "title": "Fellowship in diabetes and metabolic disorders in pregnancy",
+      "slug": "fellowship-in-diabetes-and-metabolic-disorders-in-pregnancy"
+    },
+    {
+      "title": "Fellowship in maternal metabolic medicine",
+      "slug": "fellowship-in-maternal-metabolic-medicine"
+    }
+  ],
+  "fellowship-in-obstetric-infectious-diseases": [
+    {
+      "title": "Fellowship in pregnancy related infections",
+      "slug": "fellowship-in-pregnancy-related-infections"
+    },
+    {
+      "title": "Fellowship in torch infections in pregnancy",
+      "slug": "fellowship-in-torch-infections-in-pregnancy"
+    }
+  ],
+  "fellowship-in-obstetrics-and-gynaecology": [
+    {
+      "title": "PG Diploma in obstetrics and gynecology",
+      "slug": "pg-diploma-in-obstetrics-and-gynaecology"
+    },
+    {
+      "title": "Fellowship in gynecological medical disorders",
+      "slug": "fellowship-in-gynecological-medical-disorders"
+    }
+  ],
+  "fellowship-in-obstetrics-medicine": [
+    {
+      "title": "Fellowship in medical complications of pregnancy",
+      "slug": "fellowship-in-medical-complications-of-pregnancy"
+    },
+    {
+      "title": "Fellowship in medical disorders in pregnancy",
+      "slug": "fellowship-in-medical-disorders-in-pregnancy"
+    }
+  ],
+  "fellowship-in-ocular-oncology": [
+    {
+      "title": "Fellowship in ophthalmology",
+      "slug": "fellowship-in-ophthalmology"
+    },
+    {
+      "title": "Fellowship in pediatric ophthalmology",
+      "slug": "fellowship-in-pediatric-ophthalmology"
+    }
+  ],
+  "fellowship-in-oncogynecology": [
+    {
+      "title": "Fellowship in gynaecologic oncology",
+      "slug": "fellowship-in-gynecologic-oncology"
+    },
+    {
+      "title": "Fellowship in cervical cancer",
+      "slug": "fellowship-in-cervical-cancer"
+    }
+  ],
+  "fellowship-in-oncology": [
+    {
+      "title": "Fellowship in adolescent and young adult oncology",
+      "slug": "fellowship-in-adolescent-and-young-adult-oncology"
+    },
+    {
+      "title": "Fellowship in clinical oncology",
+      "slug": "fellowship-in-clinical-oncology"
+    }
+  ],
+  "fellowship-in-oncopathology": [
+    {
+      "title": "Fellowship in cytopathology",
+      "slug": "fellowship-in-cytopathology"
+    },
+    {
+      "title": "Fellowship in gynaecologic pathology",
+      "slug": "fellowship-in-gynecologic-pathology"
+    }
+  ],
+  "fellowship-in-oncosurgery": [
+    {
+      "title": "Fellowship in surgical oncology",
+      "slug": "fellowship-in-surgical-oncology"
+    },
+    {
+      "title": "Fellowship in head and neck oncosurgery",
+      "slug": "fellowship-in-head-and-neck-oncosurgery"
+    }
+  ],
+  "fellowship-in-ophthalmology": [
+    {
+      "title": "Fellowship in ocular oncology",
+      "slug": "fellowship-in-ocular-oncology"
+    },
+    {
+      "title": "Fellowship in pediatric ophthalmology",
+      "slug": "fellowship-in-pediatric-ophthalmology"
+    }
+  ],
+  "fellowship-in-oral-and-maxillofacial-surgery": [
+    {
+      "title": "Fellowship in oral surgery",
+      "slug": "fellowship-in-oral-surgery"
+    },
+    {
+      "title": "Fellowship in maxillofacial surgery",
+      "slug": "fellowship-in-maxillofacial-surgery"
+    }
+  ],
+  "fellowship-in-oral-implantology": [
+    {
+      "title": "PG Diploma in oral implantology",
+      "slug": "pg-diploma-in-oral-implantology"
+    },
+    {
+      "title": "Fellowship in implantology",
+      "slug": "fellowship-in-implantology"
+    }
+  ],
+  "fellowship-in-oral-oncology": [
+    {
+      "title": "Fellowship in maxillofacial radiology",
+      "slug": "fellowship-in-maxillofacial-radiology"
+    },
+    {
+      "title": "Certificate in dental oncology",
+      "slug": "certificate-in-dental-oncology"
+    }
+  ],
+  "fellowship-in-oral-radiology": [
+    {
+      "title": "Fellowship in maxillofacial radiology",
+      "slug": "fellowship-in-maxillofacial-radiology"
+    },
+    {
+      "title": "PG Diploma in oral medicine",
+      "slug": "pg-diploma-in-oral-medicine"
+    }
+  ],
+  "fellowship-in-oral-surgery": [
+    {
+      "title": "PG Diploma in oral surgery",
+      "slug": "pg-diploma-in-oral-surgery"
+    },
+    {
+      "title": "Fellowship in orthognathic surgery",
+      "slug": "fellowship-in-orthognathic-surgery"
+    }
+  ],
+  "fellowship-in-orthodontics": [
+    {
+      "title": "PG Diploma in orthodontics",
+      "slug": "pg-diploma-in-orthodontics"
+    },
+    {
+      "title": "Fellowship in pediatric orthodontics",
+      "slug": "fellowship-in-pediatric-orthodontics"
+    }
+  ],
+  "fellowship-in-orthognathic-surgery": [
+    {
+      "title": "Fellowship in oral and maxillofacial surgery",
+      "slug": "fellowship-in-oral-and-maxillofacial-surgery"
+    },
+    {
+      "title": "Fellowship in maxillofacial surgery",
+      "slug": "fellowship-in-maxillofacial-surgery"
+    }
+  ],
+  "fellowship-in-orthopedic": [
+    {
+      "title": "Fellowship in joint replacement",
+      "slug": "fellowship-in-joint-replacement"
+    },
+    {
+      "title": "PG Diploma in orthopedics",
+      "slug": "pg-diploma-in-orthopedics"
+    }
+  ],
+  "fellowship-in-orthopedic-oncology": [
+    {
+      "title": "Fellowship in bone and soft tissue medical oncology",
+      "slug": "fellowship-in-bone-and-soft-tissue-medical-oncology"
+    },
+    {
+      "title": "Fellowship in orthopedic surgery",
+      "slug": "fellowship-in-orthopedic-surgery"
+    }
+  ],
+  "fellowship-in-orthopedic-surgery": [
+    {
+      "title": "Fellowship in hand surgery",
+      "slug": "fellowship-in-hand-surgery"
+    },
+    {
+      "title": "Fellowship in orthopedic oncology",
+      "slug": "fellowship-in-orthopedic-oncology"
+    }
+  ],
+  "fellowship-in-osteoporosis-in-women": [
+    {
+      "title": "Fellowship in menopause management",
+      "slug": "fellowship-in-menopause-management"
+    },
+    {
+      "title": "Fellowship in postmenopausal health",
+      "slug": "fellowship-in-postmenopausal-health"
+    }
+  ],
+  "fellowship-in-otology": [
+    {
+      "title": "Fellowship in otorhinolaryngology",
+      "slug": "fellowship-in-otorhinolaryngology"
+    },
+    {
+      "title": "Fellowship in laryngology",
+      "slug": "fellowship-in-laryngology"
+    }
+  ],
+  "fellowship-in-otorhinolaryngology": [
+    {
+      "title": "Certificate in otorhinolaryngology",
+      "slug": "certificate-in-otorhinolaryngology"
+    },
+    {
+      "title": "Fellowship in paediatric ENT",
+      "slug": "fellowship-in-paediatric-ent"
+    }
+  ],
+  "fellowship-in-overactive-bladder-management": [
+    {
+      "title": "Fellowship in urogynecology",
+      "slug": "fellowship-in-urogynecology"
+    },
+    {
+      "title": "Fellowship in recurrent urinary tract infection in women",
+      "slug": "fellowship-in-recurrent-urinary-tract-infections-in-women"
+    }
+  ],
+  "fellowship-in-ovulatory-disorders": [
+    {
+      "title": "Fellowship in amenorrhea and oligomenorrhea",
+      "slug": "fellowship-in-amenorrhea-and-oligomenorrhea"
+    },
+    {
+      "title": "Fellowship in hyperandrogenism management",
+      "slug": "fellowship-in-hyperandrogenism-management"
+    }
+  ],
+  "fellowship-in-pacemaker-and-device-management": [
+    {
+      "title": "Fellowship in remote cardiac monitoring",
+      "slug": "fellowship-in-remote-cardiac-monitoring"
+    },
+    {
+      "title": "Fellowship in heart rhythm disorders",
+      "slug": "fellowship-in-heart-rhythm-disorders"
+    }
+  ],
+  "fellowship-in-paediatric-cancer-supportive-care": [
+    {
+      "title": "Fellowship in paediatric cancer survivorship",
+      "slug": "fellowship-in-paediatric-cancer-survivorship"
+    },
+    {
+      "title": "Fellowship in pediatric oncology",
+      "slug": "fellowship-in-pediatric-oncology"
+    }
+  ],
+  "fellowship-in-paediatric-cancer-survivorship": [
+    {
+      "title": "Fellowship in paediatric cancer supportive care",
+      "slug": "fellowship-in-paediatric-cancer-supportive-care"
+    },
+    {
+      "title": "Fellowship in paediatric solid tumour oncology",
+      "slug": "fellowship-in-paediatric-solid-tumour-oncology"
+    }
+  ],
+  "fellowship-in-paediatric-endocrinology": [
+    {
+      "title": "Fellowship in puberty disorders",
+      "slug": "fellowship-in-puberty-disorders"
+    },
+    {
+      "title": "PG Diploma in endocrinology",
+      "slug": "pg-diploma-in-endocrinology"
+    }
+  ],
+  "fellowship-in-paediatric-ent": [
+    {
+      "title": "Fellowship in otorhinolaryngology (ENT)",
+      "slug": "fellowship-in-ent-otorhinolaryngology"
+    },
+    {
+      "title": "Fellowship in otorhinolaryngology",
+      "slug": "fellowship-in-otorhinolaryngology"
+    }
+  ],
+  "fellowship-in-paediatric-haemato-oncology": [
+    {
+      "title": "Fellowship in paediatric leukaemia",
+      "slug": "fellowship-in-paediatric-leukaemia"
+    },
+    {
+      "title": "Fellowship in paediatric lymphoma",
+      "slug": "fellowship-in-paediatric-lymphoma"
+    }
+  ],
+  "fellowship-in-paediatric-leukaemia": [
+    {
+      "title": "Fellowship in paediatric lymphoma",
+      "slug": "fellowship-in-paediatric-lymphoma"
+    },
+    {
+      "title": "Fellowship in paediatric hemato oncology",
+      "slug": "fellowship-in-paediatric-haemato-oncology"
+    }
+  ],
+  "fellowship-in-paediatric-lymphoma": [
+    {
+      "title": "Fellowship in paediatric leukaemia",
+      "slug": "fellowship-in-paediatric-leukaemia"
+    },
+    {
+      "title": "Fellowship in paediatric hemato oncology",
+      "slug": "fellowship-in-paediatric-haemato-oncology"
+    }
+  ],
+  "fellowship-in-paediatric-psychology": [
+    {
+      "title": "Fellowship in child psychiatry",
+      "slug": "fellowship-in-child-psychiatry"
+    },
+    {
+      "title": "Fellowship in growth development and behaviour",
+      "slug": "fellowship-in-growth-department-and-behaviour"
+    }
+  ],
+  "fellowship-in-paediatric-solid-tumour-oncology": [
+    {
+      "title": "Fellowship in pediatric neuro oncology",
+      "slug": "fellowship-in-pediatric-neuro-oncology"
+    },
+    {
+      "title": "Fellowship in paediatric cancer supportive care",
+      "slug": "fellowship-in-paediatric-cancer-supportive-care"
+    }
+  ],
+  "fellowship-in-paediatric-urology": [
+    {
+      "title": "Fellowship in pediatric surgery",
+      "slug": "fellowship-in-pediatric-surgery"
+    },
+    {
+      "title": "Certificate in urology",
+      "slug": "certificate-in-urology"
+    }
+  ],
+  "fellowship-in-pain-management": [
+    {
+      "title": "Fellowship in palliative medicine",
+      "slug": "fellowship-in-palliative-medicine"
+    },
+    {
+      "title": "Fellowship in anesthesia",
+      "slug": "fellowship-in-anesthesia"
+    }
+  ],
+  "fellowship-in-palliative-medicine": [
+    {
+      "title": "Fellowship in palliative oncology",
+      "slug": "fellowship-in-palliative-oncology"
+    },
+    {
+      "title": "Fellowship in pain management",
+      "slug": "fellowship-in-pain-management"
+    }
+  ],
+  "fellowship-in-palliative-oncology": [
+    {
+      "title": "Fellowship in palliative medicine",
+      "slug": "fellowship-in-palliative-medicine"
+    },
+    {
+      "title": "Fellowship in cancer symptom management",
+      "slug": "fellowship-in-cancer-symptom-management"
+    }
+  ],
+  "fellowship-in-pathology": [
+    {
+      "title": "Fellowship in gynaecologic pathology",
+      "slug": "fellowship-in-gynecologic-pathology"
+    },
+    {
+      "title": "Fellowship in renal pathology",
+      "slug": "fellowship-in-renal-pathology"
+    }
+  ],
+  "fellowship-in-pcos-management": [
+    {
+      "title": "Fellowship in adolescent PCOS management",
+      "slug": "fellowship-in-adolescent-pcos-management"
+    },
+    {
+      "title": "Fellowship in ovulatory disorders",
+      "slug": "fellowship-in-ovulatory-disorders"
+    }
+  ],
+  "fellowship-in-pediatric-adolescent-gynaecology": [
+    {
+      "title": "Fellowship in adolescent menstrual disorders",
+      "slug": "fellowship-in-adolescent-menstrual-disorders"
+    },
+    {
+      "title": "Fellowship in adolescent reproductive health",
+      "slug": "fellowship-in-adolescent-reproductive-health"
+    }
+  ],
+  "fellowship-in-pediatric-cardiac-surgery": [
+    {
+      "title": "Fellowship in pediatric cardiology",
+      "slug": "fellowship-in-pediatric-cardiology"
+    },
+    {
+      "title": "Fellowship in minimally invasive cardiac surgery",
+      "slug": "fellowship-in-minimally-invasive-cardiac-surgery"
+    }
+  ],
+  "fellowship-in-pediatric-cardiology": [
+    {
+      "title": "Fellowship in congenital heart disease",
+      "slug": "fellowship-in-congenital-heart-disease"
+    },
+    {
+      "title": "Fellowship in pediatric cardiac surgery",
+      "slug": "fellowship-in-pediatric-cardiac-surgery"
+    }
+  ],
+  "fellowship-in-pediatric-critical-care": [
+    {
+      "title": "Fellowship in pediatric nursing",
+      "slug": "fellowship-in-pediatric-nursing"
+    },
+    {
+      "title": "Fellowship in pediatric neonatology",
+      "slug": "fellowship-in-pediatrics-neonatology"
+    }
+  ],
+  "fellowship-in-pediatric-dentistry": [
+    {
+      "title": "Fellowship in pedodontists",
+      "slug": "fellowship-in-pedodontist"
+    },
+    {
+      "title": "PG Diploma in orthodontics",
+      "slug": "pg-diploma-in-orthodontics"
+    }
+  ],
+  "fellowship-in-pediatric-echocardiography": [
+    {
+      "title": "Fellowship in fetal echocardiography",
+      "slug": "fellowship-in-fetal-echocardiography"
+    },
+    {
+      "title": "Fellowship in neonatal echocardiography",
+      "slug": "fellowship-in-neonatal-echocardiography"
+    }
+  ],
+  "fellowship-in-pediatric-gastroenterology": [
+    {
+      "title": "Fellowship in gastroenterology",
+      "slug": "fellowship-in-gastroenterology"
+    },
+    {
+      "title": "PG Diploma in gastroenterology",
+      "slug": "pg-diploma-in-gastroenterology"
+    }
+  ],
+  "fellowship-in-pediatric-genetics-and-metabolism": [
+    {
+      "title": "Fellowship in clinical genetics",
+      "slug": "fellowship-in-clinical-genetics"
+    },
+    {
+      "title": "Fellowship in pediatric orthopedics",
+      "slug": "fellowship-in-pediatric-orthopedic"
+    }
+  ],
+  "fellowship-in-pediatric-hematology": [
+    {
+      "title": "PG Diploma in hematology",
+      "slug": "pg-diploma-in-hematology"
+    },
+    {
+      "title": "Certificate in hematology",
+      "slug": "certificate-in-hematology"
+    }
+  ],
+  "fellowship-in-pediatric-nephrology": [
+    {
+      "title": "Fellowship in nephrology",
+      "slug": "fellowship-in-nephrology"
+    },
+    {
+      "title": "PG Diploma in nephrology",
+      "slug": "pg-diploma-in-nephrology"
+    }
+  ],
+  "fellowship-in-pediatric-neuro-oncology": [
+    {
+      "title": "Fellowship in paediatric solid tumour oncology",
+      "slug": "fellowship-in-paediatric-solid-tumour-oncology"
+    },
+    {
+      "title": "Fellowship in pediatric neurosurgery",
+      "slug": "fellowship-in-pediatric-neurosurgery"
+    }
+  ],
+  "fellowship-in-pediatric-neurology": [
+    {
+      "title": "Certificate in pediatric neurology",
+      "slug": "certificate-in-pediatric-neurology"
+    },
+    {
+      "title": "Fellowship in pediatric neurosurgery",
+      "slug": "fellowship-in-pediatric-neurosurgery"
+    }
+  ],
+  "fellowship-in-pediatric-neurosurgery": [
+    {
+      "title": "Fellowship in pediatric neurology",
+      "slug": "fellowship-in-pediatric-neurology"
+    },
+    {
+      "title": "Fellowship in pediatric neuro oncology",
+      "slug": "fellowship-in-pediatric-neuro-oncology"
+    }
+  ],
+  "fellowship-in-pediatric-nursing": [
+    {
+      "title": "Fellowship in pediatric critical care",
+      "slug": "fellowship-in-pediatric-critical-care"
+    },
+    {
+      "title": "Fellowship in pediatric pulmonology",
+      "slug": "fellowship-in-pediatric-pulmonology"
+    }
+  ],
+  "fellowship-in-pediatric-oncology": [
+    {
+      "title": "Fellowship in adolescent and young adult oncology",
+      "slug": "fellowship-in-adolescent-and-young-adult-oncology"
+    },
+    {
+      "title": "Fellowship in paediatric cancer survivorship",
+      "slug": "fellowship-in-paediatric-cancer-survivorship"
+    }
+  ],
+  "fellowship-in-pediatric-ophthalmology": [
+    {
+      "title": "Fellowship in ophthalmology",
+      "slug": "fellowship-in-ophthalmology"
+    },
+    {
+      "title": "Fellowship in ocular oncology",
+      "slug": "fellowship-in-ocular-oncology"
+    }
+  ],
+  "fellowship-in-pediatric-orthodontics": [
+    {
+      "title": "Fellowship in pediatric dentistry",
+      "slug": "fellowship-in-pediatric-dentistry"
+    },
+    {
+      "title": "Fellowship in orthodontics",
+      "slug": "fellowship-in-orthodontics"
+    }
+  ],
+  "fellowship-in-pediatric-orthopedic": [
+    {
+      "title": "Certificate in paediatric orthopaedics",
+      "slug": "certificate-in-paediatric-orthopaedics"
+    },
+    {
+      "title": "Fellowship in pediatric genetics and metabolism",
+      "slug": "fellowship-in-pediatric-genetics-and-metabolism"
+    }
+  ],
+  "fellowship-in-pediatric-pulmonology": [
+    {
+      "title": "Fellowship in respiratory medicine",
+      "slug": "fellowship-in-respiratory-medicine"
+    },
+    {
+      "title": "Fellowship in pediatric nursing",
+      "slug": "fellowship-in-pediatric-nursing"
+    }
+  ],
+  "fellowship-in-pediatric-robotic-surgery": [
+    {
+      "title": "Fellowship in robotic surgery",
+      "slug": "fellowship-in-robotic-surgery"
+    },
+    {
+      "title": "Fellowship in neonatal surgery",
+      "slug": "fellowship-in-neonatal-surgery"
+    }
+  ],
+  "fellowship-in-pediatric-surgery": [
+    {
+      "title": "Fellowship in neonatal surgery",
+      "slug": "fellowship-in-neonatal-surgery"
+    },
+    {
+      "title": "Fellowship in paediatric urology",
+      "slug": "fellowship-in-paediatric-urology"
+    }
+  ],
+  "fellowship-in-pediatrics": [
+    {
+      "title": "Fellowship in growth development and behaviour",
+      "slug": "fellowship-in-growth-department-and-behaviour"
+    },
+    {
+      "title": "Fellowship in pediatrics nutrition",
+      "slug": "fellowship-in-pediatrics-nutrition"
+    }
+  ],
+  "fellowship-in-pediatrics-dermatology": [
+    {
+      "title": "Certificate in pediatric dermatology",
+      "slug": "certificate-in-pediatric-dermatology"
+    },
+    {
+      "title": "PG Diploma in dermatology",
+      "slug": "pg-diploma-in-dermatology"
+    }
+  ],
+  "fellowship-in-pediatrics-neonatology": [
+    {
+      "title": "Fellowship in pediatric critical care",
+      "slug": "fellowship-in-pediatric-critical-care"
+    },
+    {
+      "title": "Fellowship in neonatal care",
+      "slug": "fellowship-in-neontology"
+    }
+  ],
+  "fellowship-in-pediatrics-nutrition": [
+    {
+      "title": "Fellowship in pediatrics",
+      "slug": "fellowship-in-pediatrics"
+    },
+    {
+      "title": "Fellowship in clinical nutrition",
+      "slug": "fellowship-in-clinical-nutrition"
+    }
+  ],
+  "fellowship-in-pedodontist": [
+    {
+      "title": "Fellowship in pediatric dentistry",
+      "slug": "fellowship-in-pediatric-dentistry"
+    },
+    {
+      "title": "PG Diploma in aesthetic dentistry",
+      "slug": "pg-diploma-in-aesthetic-dentistry"
+    }
+  ],
+  "fellowship-in-pelvic-inflammatory-disease": [
+    {
+      "title": "Fellowship in chronic pelvic pain management",
+      "slug": "fellowship-in-chronic-pelvic-pain-management"
+    },
+    {
+      "title": "Fellowship in vaginal and vulval disorders",
+      "slug": "fellowship-in-vaginal-and-vulval-disorders"
+    }
+  ],
+  "fellowship-in-perimenopause-management": [
+    {
+      "title": "Fellowship in menopause management",
+      "slug": "fellowship-in-menopause-management"
+    },
+    {
+      "title": "Fellowship in midlife women's health",
+      "slug": "fellowship-in-midlife-womens-health"
+    }
+  ],
+  "fellowship-in-periodontology": [
+    {
+      "title": "Fellowship in implantology",
+      "slug": "fellowship-in-implantology"
+    },
+    {
+      "title": "PG Diploma in dentistry",
+      "slug": "pg-diploma-in-dentistry"
+    }
+  ],
+  "fellowship-in-peripheral-vascular-interventions": [
+    {
+      "title": "Fellowship in vascular surgery",
+      "slug": "fellowship-in-vascular-surgery"
+    },
+    {
+      "title": "Fellowship in interventional radiology",
+      "slug": "fellowship-in-interventional-radiology"
+    }
+  ],
+  "fellowship-in-pelvic-floor-medicine": [
+    {
+      "title": "Fellowship in pelvic floor rehabilitation",
+      "slug": "fellowship-in-pelvic-floor-rehabilitation"
+    },
+    {
+      "title": "Fellowship in vaginal and vulval disorders",
+      "slug": "fellowship-in-vaginal-and-vulval-disorders"
+    }
+  ],
+  "fellowship-in-pelvic-floor-rehabilitation": [
+    {
+      "title": "Fellowship in pelvic floor medicine",
+      "slug": "fellowship-in-pelvic-floor-medicine"
+    },
+    {
+      "title": "Fellowship in female urinary incontinence",
+      "slug": "fellowship-in-female-urinary-incontinence"
+    }
+  ],
+  "fellowship-in-pet-ct-imaging": [
+    {
+      "title": "Fellowship in molecular imaging in oncology",
+      "slug": "fellowship-in-molecular-imaging-in-oncology"
+    },
+    {
+      "title": "Fellowship in nuclear cardiology",
+      "slug": "fellowship-in-nuclear-cardiology"
+    }
+  ],
+  "fellowship-in-phacoemulsification": [
+    {
+      "title": "Fellowship in cornea",
+      "slug": "fellowship-in-cornea"
+    },
+    {
+      "title": "Fellowship in refractive surgeries",
+      "slug": "fellowship-in-refractive-surgeries"
+    }
+  ],
+  "fellowship-in-plastic-surgery": [
+    {
+      "title": "Fellowship in burn and reconstructive surgery",
+      "slug": "fellowship-in-burn-reconstructive-surgery"
+    },
+    {
+      "title": "Fellowship in hand surgery",
+      "slug": "fellowship-in-hand-surgery"
+    }
+  ],
+  "fellowship-in-pneumatology": [
+    {
+      "title": "Fellowship in pulmonary medicine",
+      "slug": "fellowship-in-pulmonary-medicine"
+    },
+    {
+      "title": "Fellowship in pulmonary hypertension",
+      "slug": "fellowship-in-pulmonary-hypertension"
+    }
+  ],
+  "fellowship-in-postmenopausal-health": [
+    {
+      "title": "Fellowship in menopause medicine",
+      "slug": "fellowship-in-menopause-medicine"
+    },
+    {
+      "title": "Fellowship in osteoporosis in women",
+      "slug": "fellowship-in-osteoporosis-in-women"
+    }
+  ],
+  "fellowship-in-precision-cancer-medicine": [
+    {
+      "title": "Fellowship in precision oncology",
+      "slug": "fellowship-in-precision-oncology"
+    },
+    {
+      "title": "Fellowship in precision diagnostic oncology",
+      "slug": "fellowship-in-precision-diagnostic-oncology"
+    }
+  ],
+  "fellowship-in-precision-cardiovascular-medicine": [
+    {
+      "title": "Fellowship in cardiovascular genetics",
+      "slug": "fellowship-in-cardiovascular-genetics"
+    },
+    {
+      "title": "Fellowship in cardiovascular risk management",
+      "slug": "fellowship-in-cardiovascular-risk-management"
+    }
+  ],
+  "fellowship-in-precision-diagnostic-oncology": [
+    {
+      "title": "Fellowship in cancer biomarker testing",
+      "slug": "fellowship-in-cancer-biomarker-testing"
+    },
+    {
+      "title": "Fellowship in precision cancer medicine",
+      "slug": "fellowship-in-precision-cancer-medicine"
+    }
+  ],
+  "fellowship-in-precision-oncology": [
+    {
+      "title": "Fellowship in precision cancer medicine",
+      "slug": "fellowship-in-precision-cancer-medicine"
+    },
+    {
+      "title": "Fellowship in cancer genomics",
+      "slug": "fellowship-in-cancer-genomics"
+    }
+  ],
+  "fellowship-in-pregnancy-related-infections": [
+    {
+      "title": "Fellowship in torch infections in pregnancy",
+      "slug": "fellowship-in-torch-infections-in-pregnancy"
+    },
+    {
+      "title": "Fellowship in maternal sepsis management",
+      "slug": "fellowship-in-maternal-sepsis-management"
+    }
+  ],
+  "fellowship-in-premature-ovarian-insufficiency": [
+    {
+      "title": "Fellowship in fertility preservation",
+      "slug": "fellowship-in-fertility-preservation"
+    },
+    {
+      "title": "Fellowship in perimenopause management",
+      "slug": "fellowship-in-perimenopause-management"
+    }
+  ],
+  "fellowship-in-prenatal-diagnosis": [
+    {
+      "title": "Fellowship in prenatal screening and diagnosis",
+      "slug": "fellowship-in-prenatal-screening-and-diagnosis"
+    },
+    {
+      "title": "Fellowship in first trimester screening",
+      "slug": "fellowship-in-first-trimester-screening"
+    }
+  ],
+  "fellowship-in-prenatal-screening-and-diagnosis": [
+    {
+      "title": "Fellowship in first trimester screening",
+      "slug": "fellowship-in-first-trimester-screening"
+    },
+    {
+      "title": "Fellowship in prenatal diagnosis",
+      "slug": "fellowship-in-prenatal-diagnosis"
+    }
+  ],
+  "fellowship-in-preventive-cardiology": [
+    {
+      "title": "Fellowship in cardio oncology",
+      "slug": "fellowship-in-cardio-oncology"
+    },
+    {
+      "title": "Fellowship in lifestyle cardiology",
+      "slug": "fellowship-in-lifestyle-cardiology"
+    }
+  ],
+  "fellowship-in-preventive-gynaecology": [
+    {
+      "title": "Fellowship in women's preventive healthcare",
+      "slug": "fellowship-in-womens-preventive-healthcare"
+    },
+    {
+      "title": "Fellowship in cervical cancer screening",
+      "slug": "fellowship-in-cervical-cancer-screening"
+    }
+  ],
+  "fellowship-in-preventive-oncology": [
+    {
+      "title": "Fellowship in cancer prevention",
+      "slug": "fellowship-in-cancer-prevention"
+    },
+    {
+      "title": "Fellowship in tobacco cessation and cancer prevention",
+      "slug": "fellowship-in-tobacco-cessation-and-cancer-prevention"
+    }
+  ],
+  "fellowship-in-prosthodontics": [
+    {
+      "title": "PG Diploma in prosthodontics",
+      "slug": "pg-diploma-in-prosthodontics"
+    },
+    {
+      "title": "Fellowship in dentistry",
+      "slug": "fellowship-in-dentistry"
+    }
+  ],
+  "fellowship-in-proton-beam-therapy": [
+    {
+      "title": "Fellowship in radiation oncology",
+      "slug": "fellowship-in-radiation-oncology"
+    },
+    {
+      "title": "Fellowship in intensity modulated radiation therapy",
+      "slug": "fellowship-in-intensity-modulated-radiation-therapy-imrt"
+    }
+  ],
+  "fellowship-in-psychiatric": [
+    {
+      "title": "PG Diploma in clinical psychiatry",
+      "slug": "pg-diploma-in-clinical-psychiatry"
+    },
+    {
+      "title": "PG Diploma in psychiatry medicine",
+      "slug": "pg-diploma-in-psychiatry-medicine"
+    }
+  ],
+  "fellowship-in-psychiatry-medicine": [
+    {
+      "title": "PG Diploma in psychiatry medicine",
+      "slug": "pg-diploma-in-psychiatry-medicine"
+    },
+    {
+      "title": "Fellowship in geriatric psychiatry",
+      "slug": "fellowship-in-geriatric-psychiatry"
+    }
+  ],
+  "fellowship-in-puberty-disorders": [
+    {
+      "title": "Fellowship in paediatric endocrinology",
+      "slug": "fellowship-in-paediatric-endocrinology"
+    },
+    {
+      "title": "Fellowship in adolescent gynaecological endocrinology",
+      "slug": "fellowship-in-adolescent-gynaecological-endocrinology"
+    }
+  ],
+  "fellowship-in-pulmonary-hypertension": [
+    {
+      "title": "Fellowship in pneumatology",
+      "slug": "fellowship-in-pneumatology"
+    },
+    {
+      "title": "Fellowship in sleep medicine",
+      "slug": "fellowship-in-sleep-medicine"
+    }
+  ],
+  "fellowship-in-pulmonary-medicine": [
+    {
+      "title": "Fellowship in lung medical oncology",
+      "slug": "fellowship-in-lung-medical-oncology"
+    },
+    {
+      "title": "Fellowship in pneumatology",
+      "slug": "fellowship-in-pneumatology"
+    }
+  ],
+  "fellowship-in-pulmonology-medicine": [
+    {
+      "title": "PG Diploma in respiratory medicine",
+      "slug": "pg-diploma-in-respiratory-medicine"
+    },
+    {
+      "title": "Fellowship in interventional pulmonology",
+      "slug": "fellowship-in-interventional-pulmonology"
+    }
+  ],
+  "fellowship-in-radiation-oncology": [
+    {
+      "title": "Fellowship in brachytherapy",
+      "slug": "fellowship-in-brachytherapy"
+    },
+    {
+      "title": "Fellowship in proton beam therapy",
+      "slug": "fellowship-in-proton-beam-therapy"
+    }
+  ],
+  "fellowship-in-radiation-treatment-planning": [
+    {
+      "title": "Fellowship in image guided radiation therapy",
+      "slug": "fellowship-in-image-guided-radiation-therapy-igrt"
+    },
+    {
+      "title": "Fellowship in clinical radiation oncology",
+      "slug": "fellowship-in-clinical-radiation-oncology"
+    }
+  ],
+  "fellowship-in-radiology": [
+    {
+      "title": "Fellowship in interventional radiology",
+      "slug": "fellowship-in-interventional-radiology"
+    },
+    {
+      "title": "Certificate in vascular color doppler",
+      "slug": "certificate-in-vascular-color-doppler"
+    }
+  ],
+  "fellowship-in-recurrent-urinary-tract-infections-in-women": [
+    {
+      "title": "Fellowship in urogynecology",
+      "slug": "fellowship-in-urogynecology"
+    },
+    {
+      "title": "Fellowship in overactive bladder management",
+      "slug": "fellowship-in-overactive-bladder-management"
+    }
+  ],
+  "fellowship-in-refractive-surgeries": [
+    {
+      "title": "Fellowship in corneal and refractive surgery",
+      "slug": "fellowship-in-corneal-and-refractive-surgery"
+    },
+    {
+      "title": "Fellowship in phacoemulsification",
+      "slug": "fellowship-in-phacoemulsification"
+    }
+  ],
+  "fellowship-in-regenerative-medicine": [
+    {
+      "title": "Certificate in regenerative medicine",
+      "slug": "certificate-in-regenerative-medicine"
+    },
+    {
+      "title": "Fellowship in aesthetic medicine",
+      "slug": "fellowship-in-aesthetic-medicine"
+    }
+  ],
+  "fellowship-in-remote-cardiac-monitoring": [
+    {
+      "title": "Fellowship in pacemaker and device management",
+      "slug": "fellowship-in-pacemaker-and-device-management"
+    },
+    {
+      "title": "Fellowship in telecardiology",
+      "slug": "fellowship-in-telecardiology"
+    }
+  ],
+  "fellowship-in-renal-pathology": [
+    {
+      "title": "Fellowship in nephrology",
+      "slug": "fellowship-in-nephrology"
+    },
+    {
+      "title": "Fellowship in pathology",
+      "slug": "fellowship-in-pathology"
+    }
+  ],
+  "fellowship-in-reproductive-endocrinology": [
+    {
+      "title": "Fellowship in gynaecological endocrinology",
+      "slug": "fellowship-in-gynecological-endocrinology"
+    },
+    {
+      "title": "Fellowship in reproductive medicine",
+      "slug": "fellowship-in-reproductive-medicine"
+    }
+  ],
+  "fellowship-in-reproductive-genetics": [
+    {
+      "title": "Fellowship in cardiovascular genetics",
+      "slug": "fellowship-in-cardiovascular-genetics"
+    },
+    {
+      "title": "Fellowship in genetic disorders in pregnancy",
+      "slug": "fellowship-in-genetic-disorders-in-pregnancy"
+    }
+  ],
+  "fellowship-in-reproductive-medicine": [
+    {
+      "title": "Fellowship in IVF management",
+      "slug": "fellowship-in-ivf-management"
+    },
+    {
+      "title": "Fellowship in reproductive endocrinology",
+      "slug": "fellowship-in-reproductive-endocrinology"
+    }
+  ],
+  "fellowship-in-respiratory-medicine": [
+    {
+      "title": "Fellowship in pediatric pulmonology",
+      "slug": "fellowship-in-pediatric-pulmonology"
+    },
+    {
+      "title": "Fellowship in sleep medicine",
+      "slug": "fellowship-in-sleep-medicine"
+    }
+  ],
+  "fellowship-in-restorative-reproductive-medicine": [
+    {
+      "title": "Fellowship in reproductive medicine",
+      "slug": "fellowship-in-reproductive-medicine"
+    },
+    {
+      "title": "Fellowship in infertility management",
+      "slug": "fellowship-in-infertility-management"
+    }
+  ],
+  "fellowship-in-rheumatology": [
+    {
+      "title": "PG Diploma in rheumatology",
+      "slug": "pg-diploma-in-rheumatology"
+    },
+    {
+      "title": "Certificate in rheumatology",
+      "slug": "certificate-in-rheumatology"
+    }
+  ],
+  "fellowship-in-rhinology": [
+    {
+      "title": "Fellowship in functional endoscopic sinus surgery",
+      "slug": "fellowship-in-functional-endoscopic-sinus-surgery-fess"
+    },
+    {
+      "title": "Fellowship in rhinoplasty",
+      "slug": "fellowship-in-rhinoplasty"
+    }
+  ],
+  "fellowship-in-rhinoplasty": [
+    {
+      "title": "Fellowship in rhinology",
+      "slug": "fellowship-in-rhinology"
+    },
+    {
+      "title": "Fellowship in liposuction",
+      "slug": "fellowship-in-liposuction"
+    }
+  ],
+  "fellowship-in-robotic-gynaecological-oncology": [
+    {
+      "title": "Fellowship in robotic oncology",
+      "slug": "fellowship-in-robotic-oncology"
+    },
+    {
+      "title": "Fellowship in robotic gynaecologic surgery",
+      "slug": "fellowship-in-robotic-gynecologic-surgery"
+    }
+  ],
+  "fellowship-in-robotic-gynecologic-surgery": [
+    {
+      "title": "Fellowship in minimally invasive gynecologic surgery",
+      "slug": "fellowship-in-minimally-invasive-gynecologic-surgery"
+    },
+    {
+      "title": "Fellowship in robotic gynaecological oncology",
+      "slug": "fellowship-in-robotic-gynaecological-oncology"
+    }
+  ],
+  "fellowship-in-robotic-oncology": [
+    {
+      "title": "Fellowship in robotic surgery",
+      "slug": "fellowship-in-robotic-surgery"
+    },
+    {
+      "title": "Fellowship in robotic gynaecological oncology",
+      "slug": "fellowship-in-robotic-gynaecological-oncology"
+    }
+  ],
+  "fellowship-in-robotic-surgery": [
+    {
+      "title": "Fellowship in robotic oncology",
+      "slug": "fellowship-in-robotic-oncology"
+    },
+    {
+      "title": "Fellowship in pediatric robotic surgery",
+      "slug": "fellowship-in-pediatric-robotic-surgery"
+    }
+  ],
+  "fellowship-in-robotic-urology": [
+    {
+      "title": "Fellowship in endourology",
+      "slug": "fellowship-in-endourology"
+    },
+    {
+      "title": "Fellowship in urology surgery",
+      "slug": "fellowship-in-urology-surgery"
+    }
+  ],
+  "fellowship-in-sexology": [
+    {
+      "title": "Fellowship in female sexual dysfunction",
+      "slug": "fellowship-in-female-sexual-dysfunction"
+    },
+    {
+      "title": "Fellowship in andrology",
+      "slug": "fellowship-in-andrology"
+    }
+  ],
+  "fellowship-in-sexual-and-reproductive-health": [
+    {
+      "title": "PG Diploma in reproductive health",
+      "slug": "pg-diploma-in-reproductive-child-health"
+    },
+    {
+      "title": "Fellowship in contraceptive medicine",
+      "slug": "fellowship-in-contraceptive-medicine"
+    }
+  ],
+  "fellowship-in-skin-cancer-medical-oncology": [
+    {
+      "title": "Fellowship in medical oncology",
+      "slug": "fellowship-in-medical-oncology"
+    },
+    {
+      "title": "Fellowship in aesthetic dermatology",
+      "slug": "fellowship-in-aesthetic-dermatology"
+    }
+  ],
+  "fellowship-in-sleep-medicine": [
+    {
+      "title": "Fellowship in respiratory medicine",
+      "slug": "fellowship-in-respiratory-medicine"
+    },
+    {
+      "title": "Fellowship in pulmonary hypertension",
+      "slug": "fellowship-in-pulmonary-hypertension"
+    }
+  ],
+  "fellowship-in-social-preventive-medicine": [
+    {
+      "title": "Fellowship in hospital management",
+      "slug": "fellowship-in-hospital-management"
+    },
+    {
+      "title": "Fellowship in cancer epidemiology",
+      "slug": "fellowship-in-cancer-epidemiology"
+    }
+  ],
+  "fellowship-in-spine-surgery": [
+    {
+      "title": "Fellowship in endoscopic spine surgery",
+      "slug": "fellowship-in-endoscopic-spine-surgery"
+    },
+    {
+      "title": "Fellowship in neurosurgery",
+      "slug": "fellowship-in-neurosurgery"
+    }
+  ],
+  "fellowship-in-sports-cardiology": [
+    {
+      "title": "Fellowship in cardiac rehabilitation",
+      "slug": "fellowship-in-cardiac-rehabilitation"
+    },
+    {
+      "title": "Fellowship in sports medicine",
+      "slug": "fellowship-in-sports-medicine"
+    }
+  ],
+  "fellowship-in-sports-medicine": [
+    {
+      "title": "Fellowship in arthroscopy and sports medicine",
+      "slug": "fellowship-in-arthroscopy-and-sports-medicine"
+    },
+    {
+      "title": "Fellowship in sports cardiology",
+      "slug": "fellowship-in-sports-cardiology"
+    }
+  ],
+  "fellowship-in-stereotactic-body-radiotherapy": [
+    {
+      "title": "Fellowship in stereotactic radiosurgery",
+      "slug": "fellowship-in-stereotactic-radiosurgery"
+    },
+    {
+      "title": "Fellowship in brachytherapy",
+      "slug": "fellowship-in-brachytherapy"
+    }
+  ],
+  "fellowship-in-stereotactic-radiosurgery": [
+    {
+      "title": "Fellowship in stereotactic body radiotherapy",
+      "slug": "fellowship-in-stereotactic-body-radiotherapy"
+    },
+    {
+      "title": "Fellowship in metastatic brain tumour management",
+      "slug": "fellowship-in-metastatic-brain-tumour-management"
+    }
+  ],
+  "fellowship-in-stress-echocardiography": [
+    {
+      "title": "Fellowship in echocardiography",
+      "slug": "fellowship-in-echocardiography"
+    },
+    {
+      "title": "Fellowship in transoesophageal echocardiography",
+      "slug": "fellowship-in-transoesophageal-echocardiography"
+    }
+  ],
+  "fellowship-in-structural-heart-disease": [
+    {
+      "title": "Fellowship in TAVI TAVR",
+      "slug": "fellowship-in-tavi-tavr"
+    },
+    {
+      "title": "Fellowship in adult congenital heart disease",
+      "slug": "fellowship-in-adult-congenital-heart-disease"
+    }
+  ],
+  "fellowship-in-supportive-oncology": [
+    {
+      "title": "Fellowship in cancer symptom management",
+      "slug": "fellowship-in-cancer-symptom-management"
+    },
+    {
+      "title": "Fellowship in digital oncology",
+      "slug": "fellowship-in-digital-oncology"
+    }
+  ],
+  "fellowship-in-surgical-oncology": [
+    {
+      "title": "Fellowship in oncosurgery",
+      "slug": "fellowship-in-oncosurgery"
+    },
+    {
+      "title": "Fellowship in endocrine oncology",
+      "slug": "fellowship-in-endocrine-oncology"
+    }
+  ],
+  "fellowship-in-systemic-cancer-therapy": [
+    {
+      "title": "Fellowship in advanced medical oncology",
+      "slug": "fellowship-in-advanced-medical-oncology"
+    },
+    {
+      "title": "Fellowship in chemotherapy management",
+      "slug": "fellowship-in-chemotherapy-management"
+    }
+  ],
+  "fellowship-in-targeted-cancer-therapy": [
+    {
+      "title": "Fellowship in molecularly targeted therapy",
+      "slug": "fellowship-in-molecularly-targeted-therapy"
+    },
+    {
+      "title": "Fellowship in biological cancer therapy",
+      "slug": "fellowship-in-biological-cancer-therapy"
+    }
+  ],
+  "fellowship-in-tavi-tavr": [
+    {
+      "title": "Fellowship in TAVI",
+      "slug": "fellowship-in-transcatheter-aortic-valve-implantation-tavi"
+    },
+    {
+      "title": "Fellowship in structural heart disease",
+      "slug": "fellowship-in-structural-heart-disease"
+    }
+  ],
+  "fellowship-in-telecardiology": [
+    {
+      "title": "Fellowship in digital cardiology",
+      "slug": "fellowship-in-digital-cardiology"
+    },
+    {
+      "title": "Fellowship in holter monitoring",
+      "slug": "fellowship-in-holter-monitoring"
+    }
+  ],
+  "fellowship-in-theranostics": [
+    {
+      "title": "Fellowship in nuclear medicine oncology",
+      "slug": "fellowship-in-nuclear-medicine-oncology"
+    },
+    {
+      "title": "Fellowship in molecular imaging in oncology",
+      "slug": "fellowship-in-molecular-imaging-in-oncology"
+    }
+  ],
+  "fellowship-in-therapeutic-endo-in-gi-surgery": [
+    {
+      "title": "Fellowship in gastrointestinal endoscopy",
+      "slug": "fellowship-in-gastrointestinal-endoscopy"
+    },
+    {
+      "title": "Fellowship in gastrointestinal surgery",
+      "slug": "fellowship-in-gastrointestinal-surgery"
+    }
+  ],
+  "fellowship-in-thoracic-oncology": [
+    {
+      "title": "Certificate in thoracic oncology",
+      "slug": "certificate-in-thoracic-oncology"
+    },
+    {
+      "title": "Fellowship in lung medical oncology",
+      "slug": "fellowship-in-lung-medical-oncology"
+    }
+  ],
+  "fellowship-in-thoracic-surgery": [
+    {
+      "title": "Fellowship in cardiothoracic surgery",
+      "slug": "fellowship-in-cardiothoracic-surgery"
+    },
+    {
+      "title": "Fellowship in interventional pulmonology",
+      "slug": "fellowship-in-interventional-pulmonology"
+    }
+  ],
+  "fellowship-in-tobacco-cessation-and-cancer-prevention": [
+    {
+      "title": "Fellowship in cancer prevention",
+      "slug": "fellowship-in-cancer-prevention"
+    },
+    {
+      "title": "Fellowship in preventive oncology",
+      "slug": "fellowship-in-preventive-oncology"
+    }
+  ],
+  "fellowship-in-torch-infections-in-pregnancy": [
+    {
+      "title": "Fellowship in obstetrics infectious disease",
+      "slug": "fellowship-in-obstetric-infectious-diseases"
+    },
+    {
+      "title": "Fellowship in maternal vaccination and immunization",
+      "slug": "fellowship-in-maternal-vaccination-and-immunization"
+    }
+  ],
+  "fellowship-in-toxicology": [
+    {
+      "title": "Fellowship in emergency medicine",
+      "slug": "fellowship-in-emergency-medicine"
+    },
+    {
+      "title": "Fellowship in critical care",
+      "slug": "fellowship-in-critical-care"
+    }
+  ],
+  "fellowship-in-transcatheter-aortic-valve-implantation-tavi": [
+    {
+      "title": "Fellowship in TAVI TAVR",
+      "slug": "fellowship-in-tavi-tavr"
+    },
+    {
+      "title": "Fellowship in interventional cardiology",
+      "slug": "fellowship-in-interventional-cardiology"
+    }
+  ],
+  "fellowship-in-transoesophageal-echocardiography": [
+    {
+      "title": "Fellowship in echocardiography",
+      "slug": "fellowship-in-echocardiography"
+    },
+    {
+      "title": "Fellowship in stress echocardiography",
+      "slug": "fellowship-in-stress-echocardiography"
+    }
+  ],
+  "fellowship-in-trauma-pain-management": [
+    {
+      "title": "Fellowship in trauma surgery",
+      "slug": "fellowship-in-trauma-surgery"
+    },
+    {
+      "title": "Fellowship in interventional pain management",
+      "slug": "fellowship-in-interventional-pain-management"
+    }
+  ],
+  "fellowship-in-trauma-surgery": [
+    {
+      "title": "Fellowship in trauma pain management",
+      "slug": "fellowship-in-trauma-pain-management"
+    },
+    {
+      "title": "Fellowship in burn and reconstructive surgery",
+      "slug": "fellowship-in-burn-reconstructive-surgery"
+    }
+  ],
+  "fellowship-in-trichology": [
+    {
+      "title": "Fellowship in aesthetic dermatology",
+      "slug": "fellowship-in-aesthetic-dermatology"
+    },
+    {
+      "title": "Fellowship in cosmetology and aesthetic medicine",
+      "slug": "fellowship-in-cosmetology-aesthetic-medicine"
+    }
+  ],
+  "fellowship-in-tuberculosis": [
+    {
+      "title": "PG Diploma in tuberculosis",
+      "slug": "pg-diploma-in-tuberculosis"
+    },
+    {
+      "title": "Fellowship in infectious diseases",
+      "slug": "fellowship-in-infectious-diseases"
+    }
+  ],
+  "fellowship-in-tumour-immunology": [
+    {
+      "title": "Fellowship in immune check point inhibitors",
+      "slug": "fellowship-in-immune-checkpoint-inhibitors"
+    },
+    {
+      "title": "Fellowship in cancer immunotherapy",
+      "slug": "fellowship-in-cancer-immunotherapy"
+    }
+  ],
+  "fellowship-in-ultrasound-in-high-risk-pregnancy": [
+    {
+      "title": "Fellowship in clinical obstetrics ultrasound",
+      "slug": "fellowship-in-clinical-obstetric-ultrasound"
+    },
+    {
+      "title": "Fellowship in multiple pregnancy management",
+      "slug": "fellowship-in-multiple-pregnancy-management"
+    }
+  ],
+  "fellowship-in-urogynecology": [
+    {
+      "title": "Fellowship in overactive bladder management",
+      "slug": "fellowship-in-overactive-bladder-management"
+    },
+    {
+      "title": "Fellowship in recurrent urinary tract infection in women",
+      "slug": "fellowship-in-recurrent-urinary-tract-infections-in-women"
+    }
+  ],
+  "fellowship-in-urologic-oncology": [
+    {
+      "title": "Fellowship in urology",
+      "slug": "fellowship-in-urology"
+    },
+    {
+      "title": "Fellowship in genitourinary medical oncology",
+      "slug": "fellowship-in-genitourinary-medical-oncology"
+    }
+  ],
+  "fellowship-in-urology": [
+    {
+      "title": "PG Diploma in urology",
+      "slug": "pg-diploma-in-urology"
+    },
+    {
+      "title": "Fellowship in urologic oncology",
+      "slug": "fellowship-in-urologic-oncology"
+    }
+  ],
+  "fellowship-in-urology-surgery": [
+    {
+      "title": "Fellowship in urology",
+      "slug": "fellowship-in-urology"
+    },
+    {
+      "title": "Fellowship in robotic urology",
+      "slug": "fellowship-in-robotic-urology"
+    }
+  ],
+  "fellowship-in-uterine-fibroid-management": [
+    {
+      "title": "Fellowship in adenomyosis management",
+      "slug": "fellowship-in-adenomyosis-management"
+    },
+    {
+      "title": "Fellowship in benign gynaecological disorders",
+      "slug": "fellowship-in-benign-gynaecological-disorders"
+    }
+  ],
+  "fellowship-in-vaginal-and-vulval-disorders": [
+    {
+      "title": "Fellowship in pelvic inflammatory diseases",
+      "slug": "fellowship-in-pelvic-inflammatory-disease"
+    },
+    {
+      "title": "Fellowship in pelvic floor medicine",
+      "slug": "fellowship-in-pelvic-floor-medicine"
+    }
+  ],
+  "fellowship-in-vascular-surgery": [
+    {
+      "title": "Fellowship in peripheral vascular intervention",
+      "slug": "fellowship-in-peripheral-vascular-interventions"
+    },
+    {
+      "title": "Fellowship in cardiovascular surgery",
+      "slug": "fellowship-in-cardiovascular-surgery"
+    }
+  ],
+  "fellowship-in-vitreo-retina": [
+    {
+      "title": "PG Diploma in ophthalmology",
+      "slug": "pg-diploma-in-ophthalmology"
+    },
+    {
+      "title": "Certificate in ophthalmology",
+      "slug": "certificate-in-ophthalmology"
+    }
+  ],
+  "fellowship-in-womens-preventive-healthcare": [
+    {
+      "title": "Fellowship in preventive gynaecology",
+      "slug": "fellowship-in-preventive-gynaecology"
+    },
+    {
+      "title": "Fellowship in midlife women's health",
+      "slug": "fellowship-in-midlife-womens-health"
+    }
+  ],
+  "pg-diploma-in-dental-crown-and-bridges": [
+    {
+      "title": "PG Diploma in prosthodontics",
+      "slug": "pg-diploma-in-prosthodontics"
+    },
+    {
+      "title": "Fellowship in dentistry",
+      "slug": "fellowship-in-dentistry"
+    }
+  ],
+  "pg-diploma-in-pediatrics-medicine": [
+    {
+      "title": "PG Diploma in pediatrics",
+      "slug": "pg-diploma-in-pediatrics"
+    },
+    {
+      "title": "Certificate in pediatrics",
+      "slug": "certificate-in-pediatrics"
+    }
+  ],
+  "pg-diploma-in-addiction-medicine": [
+    {
+      "title": "Fellowship in addiction medicine",
+      "slug": "fellowship-in-addiction-medicine"
+    },
+    {
+      "title": "Certificate in addiction medicine",
+      "slug": "certificate-in-addiction-medicine"
+    }
+  ],
+  "pg-diploma-in-aesthetic-dentistry": [
+    {
+      "title": "PG Diploma in restorative dentistry",
+      "slug": "pg-diploma-in-restorative-dentistry"
+    },
+    {
+      "title": "Fellowship in pedodontists",
+      "slug": "fellowship-in-pedodontist"
+    }
+  ],
+  "pg-diploma-in-alternative-medicine": [
+    {
+      "title": "PG Diploma in regenerative medicine",
+      "slug": "pg-diploma-in-regenerative-medicine"
+    },
+    {
+      "title": "PG Diploma in anti aging medicine",
+      "slug": "pg-diploma-in-anti-aging-medicine"
+    }
+  ],
+  "pg-diploma-in-anesthesiology": [
+    {
+      "title": "Fellowship in anesthesia",
+      "slug": "fellowship-in-anesthesia"
+    },
+    {
+      "title": "PG Diploma in intensive care",
+      "slug": "pg-diploma-in-intensive-care"
+    }
+  ],
+  "pg-diploma-in-anti-aging-medicine": [
+    {
+      "title": "Fellowship in aesthetic medicine",
+      "slug": "fellowship-in-aesthetic-medicine"
+    },
+    {
+      "title": "PG Diploma in alternative medicine",
+      "slug": "pg-diploma-in-alternative-medicine"
+    }
+  ],
+  "pg-diploma-in-child-health": [
+    {
+      "title": "Certificate in child health",
+      "slug": "certificate-in-child-health"
+    },
+    {
+      "title": "PG Diploma in maternal and child health",
+      "slug": "pg-diploma-in-maternal-and-child-health"
+    }
+  ],
+  "pg-diploma-in-child-psychiatry": [
+    {
+      "title": "Fellowship in child psychiatry",
+      "slug": "fellowship-in-child-psychiatry"
+    },
+    {
+      "title": "PG Diploma in clinical psychiatry",
+      "slug": "pg-diploma-in-clinical-psychiatry"
+    }
+  ],
+  "pg-diploma-in-clinical-cardiology": [
+    {
+      "title": "Fellowship in cardio oncology",
+      "slug": "fellowship-in-cardio-oncology"
+    },
+    {
+      "title": "Fellowship in cardiovascular",
+      "slug": "fellowship-in-cardiovascular"
+    }
+  ],
+  "pg-diploma-in-clinical-neurology": [
+    {
+      "title": "Fellowship in neurology",
+      "slug": "fellowship-in-neurology"
+    },
+    {
+      "title": "Certificate in Neurology",
+      "slug": "certificate-in-neurology"
+    }
+  ],
+  "pg-diploma-in-clinical-psychiatry": [
+    {
+      "title": "PG Diploma in child psychiatry",
+      "slug": "pg-diploma-in-child-psychiatry"
+    },
+    {
+      "title": "Fellowship in psychiatric",
+      "slug": "fellowship-in-psychiatric"
+    }
+  ],
+  "pg-diploma-in-cosmetology": [
+    {
+      "title": "Fellowship in cosmetology",
+      "slug": "fellowship-in-cosmetology"
+    },
+    {
+      "title": "Certificate in cosmetology",
+      "slug": "certificate-in-cosmetology"
+    }
+  ],
+  "pg-diploma-in-cosmetology-and-aesthetic-medicine": [
+    {
+      "title": "Fellowship in cosmetology",
+      "slug": "fellowship-in-cosmetology"
+    },
+    {
+      "title": "Certificate in Aesthetic medicine",
+      "slug": "certificate-in-aesthetic-medicine"
+    }
+  ],
+  "pg-diploma-in-critical-care": [
+    {
+      "title": "Certificate in critical care",
+      "slug": "certificate-in-critical-care"
+    },
+    {
+      "title": "PG Diploma in intensive care",
+      "slug": "pg-diploma-in-intensive-care"
+    }
+  ],
+  "pg-diploma-in-dentistry": [
+    {
+      "title": "Fellowship in periodontology",
+      "slug": "fellowship-in-periodontology"
+    },
+    {
+      "title": "Certificate in dental oncology",
+      "slug": "certificate-in-dental-oncology"
+    }
+  ],
+  "pg-diploma-in-dermatology": [
+    {
+      "title": "Certificate in dermatology",
+      "slug": "certificate-in-dermatology"
+    },
+    {
+      "title": "Fellowship in pediatrics dermatology",
+      "slug": "fellowship-in-pediatrics-dermatology"
+    }
+  ],
+  "pg-diploma-in-diabetology": [
+    {
+      "title": "Fellowship in diabetes mellitus",
+      "slug": "fellowship-in-diabetes-mellitus"
+    },
+    {
+      "title": "Fellowship in cardio diabetology",
+      "slug": "fellowship-in-cardio-diabetology"
+    }
+  ],
+  "pg-diploma-in-echocardiography": [
+    {
+      "title": "Certificate in echocardiography",
+      "slug": "certificate-in-echocardiography"
+    },
+    {
+      "title": "Fellowship in transoesophageal echocardiography",
+      "slug": "fellowship-in-transoesophageal-echocardiography"
+    }
+  ],
+  "pg-diploma-in-embryology": [
+    {
+      "title": "Fellowship in embryology",
+      "slug": "fellowship-in-embryology"
+    },
+    {
+      "title": "PG Diploma in reproductive medicine",
+      "slug": "pg-diploma-in-reproductive-medicine"
+    }
+  ],
+  "pg-diploma-in-emergency-medicine": [
+    {
+      "title": "Fellowship in emergency medicine",
+      "slug": "fellowship-in-emergency-medicine"
+    },
+    {
+      "title": "Certificate in emergency medicine",
+      "slug": "certificate-in-emergency-medicine"
+    }
+  ],
+  "pg-diploma-in-endocrinology": [
+    {
+      "title": "Certificate in endocrinology",
+      "slug": "certificate-in-endocrinology"
+    },
+    {
+      "title": "Fellowship in paediatric endocrinology",
+      "slug": "fellowship-in-paediatric-endocrinology"
+    }
+  ],
+  "pg-diploma-in-endodontics": [
+    {
+      "title": "Fellowship in endodontics",
+      "slug": "fellowship-in-endodontics"
+    },
+    {
+      "title": "Fellowship in endodontics with rotary",
+      "slug": "fellowship-in-endodontics-with-rotary"
+    }
+  ],
+  "pg-diploma-in-ent": [
+    {
+      "title": "PG Diploma in otorhinolaryngology",
+      "slug": "pg-diploma-in-otorhinolaryngology"
+    },
+    {
+      "title": "Fellowship in laryngology",
+      "slug": "fellowship-in-laryngology"
+    }
+  ],
+  "pg-diploma-in-family-medicine": [
+    {
+      "title": "Fellowship in family medicine",
+      "slug": "fellowship-in-family-medicine"
+    },
+    {
+      "title": "PG Diploma in geriatric medicine",
+      "slug": "pg-diploma-in-geriatric-medicine"
+    }
+  ],
+  "pg-diploma-in-gastroenterology": [
+    {
+      "title": "Certificate in gastroenterology",
+      "slug": "certificate-in-gastroenterology"
+    },
+    {
+      "title": "Fellowship in pediatric gastroenterology",
+      "slug": "fellowship-in-pediatric-gastroenterology"
+    }
+  ],
+  "pg-diploma-in-general-medicine": [
+    {
+      "title": "Fellowship in general medicine",
+      "slug": "fellowship-in-general-medicine"
+    },
+    {
+      "title": "Certificate in general medicine",
+      "slug": "certificate-in-general-medicine"
+    }
+  ],
+  "pg-diploma-in-geriatric-medicine": [
+    {
+      "title": "PG Diploma in family medicine",
+      "slug": "pg-diploma-in-family-medicine"
+    },
+    {
+      "title": "Fellowship in geriatric oncology",
+      "slug": "fellowship-in-geriatric-oncology"
+    }
+  ],
+  "pg-diploma-in-hematology": [
+    {
+      "title": "Certificate in hematology",
+      "slug": "certificate-in-hematology"
+    },
+    {
+      "title": "Fellowship in molecular hematology",
+      "slug": "fellowship-in-molecular-hematology"
+    }
+  ],
+  "pg-diploma-in-hospital-management": [
+    {
+      "title": "Fellowship in hospital management",
+      "slug": "fellowship-in-hospital-management"
+    },
+    {
+      "title": "PG Diploma in research methodology",
+      "slug": "pg-diploma-in-research-methodology"
+    }
+  ],
+  "pg-diploma-in-infectious-diseases": [
+    {
+      "title": "PG Diploma in pediatrics infectious disease",
+      "slug": "pg-diploma-in-pediatric-infectious-disease"
+    },
+    {
+      "title": "Certificate in infection control and prevention",
+      "slug": "certificate-in-infection-control-and-prevention"
+    }
+  ],
+  "pg-diploma-in-infertility-management": [
+    {
+      "title": "Fellowship in infertility management",
+      "slug": "fellowship-in-infertility-management"
+    },
+    {
+      "title": "Fellowship in female and male infertility",
+      "slug": "fellowship-in-male-female-infertility"
+    }
+  ],
+  "pg-diploma-in-intensive-care": [
+    {
+      "title": "PG Diploma in critical care",
+      "slug": "pg-diploma-in-critical-care"
+    },
+    {
+      "title": "PG Diploma in anesthesiology",
+      "slug": "pg-diploma-in-anesthesiology"
+    }
+  ],
+  "pg-diploma-in-internal-medicine": [
+    {
+      "title": "Fellowship in internal medicine",
+      "slug": "fellowship-in-internal-medicine"
+    },
+    {
+      "title": "Certificate in internal medicine",
+      "slug": "certificate-in-internal-medicine"
+    }
+  ],
+  "pg-diploma-in-maternal-and-child-health": [
+    {
+      "title": "Certificate in maternal and child health",
+      "slug": "certificate-in-maternal-and-child-health"
+    },
+    {
+      "title": "PG Diploma in child health",
+      "slug": "pg-diploma-in-child-health"
+    }
+  ],
+  "pg-diploma-in-musculoskeletal-ultrasound": [
+    {
+      "title": "Fellowship in musculoskeletal ultrasound",
+      "slug": "fellowship-in-musculoskeletal-ultrasound"
+    },
+    {
+      "title": "Fellowship in musculoskeletal radiology",
+      "slug": "fellowship-in-musculoskeletal-radiology"
+    }
+  ],
+  "pg-diploma-in-nephrology": [
+    {
+      "title": "PG Diploma in renal medicine",
+      "slug": "pg-diploma-in-renal-medicine"
+    },
+    {
+      "title": "Fellowship in pediatric nephrology",
+      "slug": "fellowship-in-pediatric-nephrology"
+    }
+  ],
+  "pg-diploma-in-nutrition-and-dietetics": [
+    {
+      "title": "Fellowship in nutrition and dietetics",
+      "slug": "fellowship-in-nutrition-and-dietetics"
+    },
+    {
+      "title": "Certificate in clinical nutrition and dietetics",
+      "slug": "certificate-in-clinical-nutrition-and-dietetics"
+    }
+  ],
+  "pg-diploma-in-obstetrics-and-gynaecology": [
+    {
+      "title": "Certificate in obstetrics and gynecology",
+      "slug": "certificate-in-obstetrics-and-gynaecology"
+    },
+    {
+      "title": "Fellowship in obstetrics and gynaecology",
+      "slug": "fellowship-in-obstetrics-and-gynaecology"
+    }
+  ],
+  "pg-diploma-in-oncology": [
+    {
+      "title": "Certificate in oncology",
+      "slug": "certificate-in-oncology"
+    },
+    {
+      "title": "Fellowship in bone and soft tissue medical oncology",
+      "slug": "fellowship-in-bone-and-soft-tissue-medical-oncology"
+    }
+  ],
+  "pg-diploma-in-ophthalmology": [
+    {
+      "title": "Certificate in ophthalmology",
+      "slug": "certificate-in-ophthalmology"
+    },
+    {
+      "title": "Fellowship in vitreo retina",
+      "slug": "fellowship-in-vitreo-retina"
+    }
+  ],
+  "pg-diploma-in-oral-implantology": [
+    {
+      "title": "Fellowship in oral implantology",
+      "slug": "fellowship-in-oral-implantology"
+    },
+    {
+      "title": "Fellowship in periodontology",
+      "slug": "fellowship-in-periodontology"
+    }
+  ],
+  "pg-diploma-in-oral-medicine": [
+    {
+      "title": "PG Diploma in oral surgery",
+      "slug": "pg-diploma-in-oral-surgery"
+    },
+    {
+      "title": "Fellowship in oral radiology",
+      "slug": "fellowship-in-oral-radiology"
+    }
+  ],
+  "pg-diploma-in-oral-surgery": [
+    {
+      "title": "Fellowship in oral surgery",
+      "slug": "fellowship-in-oral-surgery"
+    },
+    {
+      "title": "PG Diploma in oral medicine",
+      "slug": "pg-diploma-in-oral-medicine"
+    }
+  ],
+  "pg-diploma-in-orthodontics": [
+    {
+      "title": "Fellowship in orthodontics",
+      "slug": "fellowship-in-orthodontics"
+    },
+    {
+      "title": "Fellowship in pediatric orthodontics",
+      "slug": "fellowship-in-pediatric-orthodontics"
+    }
+  ],
+  "pg-diploma-in-orthopedics": [
+    {
+      "title": "Certificate in orthopaedics",
+      "slug": "certificate-in-orthopaedics"
+    },
+    {
+      "title": "Fellowship in arthroplasty",
+      "slug": "fellowship-in-arthroplasty"
+    }
+  ],
+  "pg-diploma-in-otorhinolaryngology": [
+    {
+      "title": "Certificate in otorhinolaryngology",
+      "slug": "certificate-in-otorhinolaryngology"
+    },
+    {
+      "title": "PG Diploma in ENT",
+      "slug": "pg-diploma-in-ent"
+    }
+  ],
+  "pg-diploma-in-pathology": [
+    {
+      "title": "Certificate in pathology",
+      "slug": "certificate-in-pathology"
+    },
+    {
+      "title": "Fellowship in immunohistochemistry",
+      "slug": "fellowship-in-immunohistochemistry"
+    }
+  ],
+  "pg-diploma-in-pediatric-infectious-disease": [
+    {
+      "title": "PG Diploma in pediatrics",
+      "slug": "pg-diploma-in-pediatrics"
+    },
+    {
+      "title": "PG Diploma in infectious diseases",
+      "slug": "pg-diploma-in-infectious-diseases"
+    }
+  ],
+  "pg-diploma-in-pediatrics": [
+    {
+      "title": "PG Diploma in pediatrics medicine",
+      "slug": "pg-diploma-in-pediatrics-medicine"
+    },
+    {
+      "title": "PG Diploma in pediatrics infectious disease",
+      "slug": "pg-diploma-in-pediatric-infectious-disease"
+    }
+  ],
+  "pg-diploma-in-prosthodontics": [
+    {
+      "title": "Fellowship in prosthodontics",
+      "slug": "fellowship-in-prosthodontics"
+    },
+    {
+      "title": "PG Diploma in dental crown and bridges",
+      "slug": "pg-diploma-in-dental-crown-and-bridges"
+    }
+  ],
+  "pg-diploma-in-psychiatry-medicine": [
+    {
+      "title": "Fellowship in psychiatry medicine",
+      "slug": "fellowship-in-psychiatry-medicine"
+    },
+    {
+      "title": "Fellowship in psychiatric",
+      "slug": "fellowship-in-psychiatric"
+    }
+  ],
+  "pg-diploma-in-pulmonary-medicine": [
+    {
+      "title": "PG Diploma in respiratory medicine",
+      "slug": "pg-diploma-in-respiratory-medicine"
+    },
+    {
+      "title": "PG Diploma in tuberculosis",
+      "slug": "pg-diploma-in-tuberculosis"
+    }
+  ],
+  "pg-diploma-in-regenerative-medicine": [
+    {
+      "title": "Certificate in regenerative medicine",
+      "slug": "certificate-in-regenerative-medicine"
+    },
+    {
+      "title": "PG Diploma in alternative medicine",
+      "slug": "pg-diploma-in-alternative-medicine"
+    }
+  ],
+  "pg-diploma-in-renal-medicine": [
+    {
+      "title": "PG Diploma in nephrology",
+      "slug": "pg-diploma-in-nephrology"
+    },
+    {
+      "title": "Fellowship in cardio renal medicine",
+      "slug": "fellowship-in-cardio-renal-medicine"
+    }
+  ],
+  "pg-diploma-in-reproductive-child-health": [
+    {
+      "title": "PG Diploma in reproductive medicine",
+      "slug": "pg-diploma-in-reproductive-medicine"
+    },
+    {
+      "title": "Fellowship in sexual and reproductive health",
+      "slug": "fellowship-in-sexual-and-reproductive-health"
+    }
+  ],
+  "pg-diploma-in-reproductive-medicine": [
+    {
+      "title": "PG Diploma in embryology",
+      "slug": "pg-diploma-in-embryology"
+    },
+    {
+      "title": "PG Diploma in reproductive health",
+      "slug": "pg-diploma-in-reproductive-child-health"
+    }
+  ],
+  "pg-diploma-in-research-methodology": [
+    {
+      "title": "Certificate in research methodology",
+      "slug": "certificate-in-research-methodology"
+    },
+    {
+      "title": "PG Diploma in hospital management",
+      "slug": "pg-diploma-in-hospital-management"
+    }
+  ],
+  "pg-diploma-in-respiratory-medicine": [
+    {
+      "title": "PG Diploma in pulmonary medicine",
+      "slug": "pg-diploma-in-pulmonary-medicine"
+    },
+    {
+      "title": "Fellowship in pulmonology medicine",
+      "slug": "fellowship-in-pulmonology-medicine"
+    }
+  ],
+  "pg-diploma-in-restorative-dentistry": [
+    {
+      "title": "PG Diploma in endodontics",
+      "slug": "pg-diploma-in-endodontics"
+    },
+    {
+      "title": "PG Diploma in dental crown and bridges",
+      "slug": "pg-diploma-in-dental-crown-and-bridges"
+    }
+  ],
+  "pg-diploma-in-rheumatology": [
+    {
+      "title": "Fellowship in rheumatology",
+      "slug": "fellowship-in-rheumatology"
+    },
+    {
+      "title": "Certificate in rheumatology",
+      "slug": "certificate-in-rheumatology"
+    }
+  ],
+  "pg-diploma-in-tuberculosis": [
+    {
+      "title": "Fellowship in tuberculosis",
+      "slug": "fellowship-in-tuberculosis"
+    },
+    {
+      "title": "PG Diploma in pulmonary medicine",
+      "slug": "pg-diploma-in-pulmonary-medicine"
+    }
+  ],
+  "pg-diploma-in-ultrasonography": [
+    {
+      "title": "Certificate in pediatric abdominal ultrasound",
+      "slug": "certificate-in-pediatric-abdominal-ultrasound"
+    },
+    {
+      "title": "Certificate in vascular color doppler",
+      "slug": "certificate-in-vascular-color-doppler"
+    }
+  ],
+  "pg-diploma-in-urology": [
+    {
+      "title": "Certificate in urology",
+      "slug": "certificate-in-urology"
+    },
+    {
+      "title": "Fellowship in urology surgery",
+      "slug": "fellowship-in-urology-surgery"
+    }
+  ],
+  "certificate-in-general-medicine": [
+    {
+      "title": "PG Diploma in general medicine",
+      "slug": "pg-diploma-in-general-medicine"
+    },
+    {
+      "title": "Certificate in family medicine",
+      "slug": "certificate-in-family-medicine"
+    }
+  ],
+  "certificate-in-pediatric-dermatology": [
+    {
+      "title": "Fellowship in pediatrics dermatology",
+      "slug": "fellowship-in-pediatrics-dermatology"
+    },
+    {
+      "title": "Certificate in dermatology",
+      "slug": "certificate-in-dermatology"
+    }
+  ],
+  "certificate-in-addiction-medicine": [
+    {
+      "title": "Fellowship in addiction medicine",
+      "slug": "fellowship-in-addiction-medicine"
+    },
+    {
+      "title": "PG Diploma in addiction medicine",
+      "slug": "pg-diploma-in-addiction-medicine"
+    }
+  ],
+  "certificate-in-advanced-ultrasound-in-obstetrics-and-gynecology": [
+    {
+      "title": "Fellowship in advanced ultrasound in obstetrics and gynaecology",
+      "slug": "fellowship-in-advanced-ultrasound-in-obstetrics-gynaecology"
+    },
+    {
+      "title": "Fellowship in advanced fetal imaging",
+      "slug": "fellowship-in-advanced-fetal-imaging"
+    }
+  ],
+  "certificate-in-aesthetic-medicine": [
+    {
+      "title": "Certificate in cosmetology",
+      "slug": "certificate-in-cosmetology"
+    },
+    {
+      "title": "PG Diploma in cosmetology and aesthetic medicine",
+      "slug": "pg-diploma-in-cosmetology-and-aesthetic-medicine"
+    }
+  ],
+  "certificate-in-child-health": [
+    {
+      "title": "PG Diploma in child health",
+      "slug": "pg-diploma-in-child-health"
+    },
+    {
+      "title": "Certificate in maternal and child health",
+      "slug": "certificate-in-maternal-and-child-health"
+    }
+  ],
+  "certificate-in-clinical-cardiology": [
+    {
+      "title": "Fellowship in clinical cardiology",
+      "slug": "fellowship-in-clinical-cardiology"
+    },
+    {
+      "title": "Fellowship in ambulatory cardiology",
+      "slug": "fellowship-in-ambulatory-cardiology"
+    }
+  ],
+  "certificate-in-clinical-nutrition-and-dietetics": [
+    {
+      "title": "Fellowship in clinical nutrition",
+      "slug": "fellowship-in-clinical-nutrition"
+    },
+    {
+      "title": "PG Diploma in nutrition and dietetics",
+      "slug": "pg-diploma-in-nutrition-and-dietetics"
+    }
+  ],
+  "certificate-in-cosmetology": [
+    {
+      "title": "PG Diploma in cosmetology",
+      "slug": "pg-diploma-in-cosmetology"
+    },
+    {
+      "title": "Certificate in Aesthetic medicine",
+      "slug": "certificate-in-aesthetic-medicine"
+    }
+  ],
+  "certificate-in-critical-care": [
+    {
+      "title": "PG Diploma in critical care",
+      "slug": "pg-diploma-in-critical-care"
+    },
+    {
+      "title": "Fellowship in maternal critical care",
+      "slug": "fellowship-in-maternal-critical-care"
+    }
+  ],
+  "certificate-in-dental-oncology": [
+    {
+      "title": "Fellowship in oral oncology",
+      "slug": "fellowship-in-oral-oncology"
+    },
+    {
+      "title": "PG Diploma in dentistry",
+      "slug": "pg-diploma-in-dentistry"
+    }
+  ],
+  "certificate-in-dermatology": [
+    {
+      "title": "PG Diploma in dermatology",
+      "slug": "pg-diploma-in-dermatology"
+    },
+    {
+      "title": "Certificate in pediatric dermatology",
+      "slug": "certificate-in-pediatric-dermatology"
+    }
+  ],
+  "certificate-in-diabetic-foot-care": [
+    {
+      "title": "Fellowship in diabetic foot",
+      "slug": "fellowship-in-diabetic-foot"
+    },
+    {
+      "title": "Certificate in diabetology",
+      "slug": "certificate-in-diabetology"
+    }
+  ],
+  "certificate-in-diabetology": [
+    {
+      "title": "PG Diploma in diabetology",
+      "slug": "pg-diploma-in-diabetology"
+    },
+    {
+      "title": "Certificate in diabetic foot care",
+      "slug": "certificate-in-diabetic-foot-care"
+    }
+  ],
+  "certificate-in-ecg-interpretation": [
+    {
+      "title": "Fellowship in ECG interpretation",
+      "slug": "fellowship-in-ecg-interpretation"
+    },
+    {
+      "title": "Certificate in essential cardiology",
+      "slug": "certificate-in-essential-cardiology"
+    }
+  ],
+  "certificate-in-echocardiography": [
+    {
+      "title": "PG Diploma in echocardiography",
+      "slug": "pg-diploma-in-echocardiography"
+    },
+    {
+      "title": "Fellowship in stress echocardiography",
+      "slug": "fellowship-in-stress-echocardiography"
+    }
+  ],
+  "certificate-in-emergency-medicine": [
+    {
+      "title": "PG Diploma in emergency medicine",
+      "slug": "pg-diploma-in-emergency-medicine"
+    },
+    {
+      "title": "Fellowship in critical care",
+      "slug": "fellowship-in-critical-care"
+    }
+  ],
+  "certificate-in-endocrinology": [
+    {
+      "title": "Fellowship in endocrinology",
+      "slug": "fellowship-in-endocrinology"
+    },
+    {
+      "title": "PG Diploma in endocrinology",
+      "slug": "pg-diploma-in-endocrinology"
+    }
+  ],
+  "certificate-in-essential-cardiology": [
+    {
+      "title": "Certificate in ECG interpretation",
+      "slug": "certificate-in-ecg-interpretation"
+    },
+    {
+      "title": "Fellowship in acute cardiac care",
+      "slug": "fellowship-in-acute-cardiac-care"
+    }
+  ],
+  "certificate-in-family-medicine": [
+    {
+      "title": "Fellowship in family medicine",
+      "slug": "fellowship-in-family-medicine"
+    },
+    {
+      "title": "Certificate in general medicine",
+      "slug": "certificate-in-general-medicine"
+    }
+  ],
+  "certificate-in-gastroenterology": [
+    {
+      "title": "Fellowship in gastroenterology",
+      "slug": "fellowship-in-gastroenterology"
+    },
+    {
+      "title": "PG Diploma in gastroenterology",
+      "slug": "pg-diploma-in-gastroenterology"
+    }
+  ],
+  "certificate-in-hematology": [
+    {
+      "title": "PG Diploma in hematology",
+      "slug": "pg-diploma-in-hematology"
+    },
+    {
+      "title": "Fellowship in pediatric hematology",
+      "slug": "fellowship-in-pediatric-hematology"
+    }
+  ],
+  "certificate-in-hernia": [
+    {
+      "title": "Fellowship in laparoscopic hernia surgery",
+      "slug": "fellowship-in-laparoscopic-hernia-surgery"
+    },
+    {
+      "title": "Fellowship in abdominal wall reconstruction",
+      "slug": "fellowship-in-abdominal-wall-reconstruction"
+    }
+  ],
+  "certificate-in-histopathology": [
+    {
+      "title": "Certificate in pathology",
+      "slug": "certificate-in-pathology"
+    },
+    {
+      "title": "Certificate in oncopathology",
+      "slug": "certificate-in-oncopathology"
+    }
+  ],
+  "certificate-in-infection-control-and-prevention": [
+    {
+      "title": "Fellowship in infectious diseases",
+      "slug": "fellowship-in-infectious-diseases"
+    },
+    {
+      "title": "Certificate in vaccine administration",
+      "slug": "certificate-in-vaccine-administration"
+    }
+  ],
+  "certificate-in-internal-medicine": [
+    {
+      "title": "Fellowship in internal medicine",
+      "slug": "fellowship-in-internal-medicine"
+    },
+    {
+      "title": "PG Diploma in internal medicine",
+      "slug": "pg-diploma-in-internal-medicine"
+    }
+  ],
+  "certificate-in-maternal-and-child-health": [
+    {
+      "title": "PG Diploma in maternal and child health",
+      "slug": "pg-diploma-in-maternal-and-child-health"
+    },
+    {
+      "title": "Certificate in child health",
+      "slug": "certificate-in-child-health"
+    }
+  ],
+  "certificate-in-neurology": [
+    {
+      "title": "PG Diploma in clinical neurology",
+      "slug": "pg-diploma-in-clinical-neurology"
+    },
+    {
+      "title": "Certificate in pediatric neurology",
+      "slug": "certificate-in-pediatric-neurology"
+    }
+  ],
+  "certificate-in-neuropathology": [
+    {
+      "title": "Fellowship in neuropathology",
+      "slug": "fellowship-in-neuropathology"
+    },
+    {
+      "title": "Certificate in oncopathology",
+      "slug": "certificate-in-oncopathology"
+    }
+  ],
+  "certificate-in-obstetrics-and-gynaecology": [
+    {
+      "title": "PG Diploma in obstetrics and gynecology",
+      "slug": "pg-diploma-in-obstetrics-and-gynaecology"
+    },
+    {
+      "title": "Fellowship in abnormal uterine bleeding",
+      "slug": "fellowship-in-abnormal-uterine-bleeding"
+    }
+  ],
+  "certificate-in-oncology": [
+    {
+      "title": "PG Diploma in oncology",
+      "slug": "pg-diploma-in-oncology"
+    },
+    {
+      "title": "Certificate in thoracic oncology",
+      "slug": "certificate-in-thoracic-oncology"
+    }
+  ],
+  "certificate-in-oncopathology": [
+    {
+      "title": "Certificate in histopathology",
+      "slug": "certificate-in-histopathology"
+    },
+    {
+      "title": "Certificate in neuropathology",
+      "slug": "certificate-in-neuropathology"
+    }
+  ],
+  "certificate-in-ophthalmology": [
+    {
+      "title": "PG Diploma in ophthalmology",
+      "slug": "pg-diploma-in-ophthalmology"
+    },
+    {
+      "title": "Fellowship in vitreo retina",
+      "slug": "fellowship-in-vitreo-retina"
+    }
+  ],
+  "certificate-in-orthopaedics": [
+    {
+      "title": "Certificate in paediatric orthopaedics",
+      "slug": "certificate-in-paediatric-orthopaedics"
+    },
+    {
+      "title": "PG Diploma in orthopedics",
+      "slug": "pg-diploma-in-orthopedics"
+    }
+  ],
+  "certificate-in-otorhinolaryngology": [
+    {
+      "title": "PG Diploma in otorhinolaryngology",
+      "slug": "pg-diploma-in-otorhinolaryngology"
+    },
+    {
+      "title": "Fellowship in otology",
+      "slug": "fellowship-in-otology"
+    }
+  ],
+  "certificate-in-paediatric-orthopaedics": [
+    {
+      "title": "Certificate in orthopaedics",
+      "slug": "certificate-in-orthopaedics"
+    },
+    {
+      "title": "Fellowship in pediatric orthopedics",
+      "slug": "fellowship-in-pediatric-orthopedic"
+    }
+  ],
+  "certificate-in-pain-management": [
+    {
+      "title": "Fellowship in interventional pain management",
+      "slug": "fellowship-in-interventional-pain-management"
+    },
+    {
+      "title": "Certificate in rehabilitation therapy",
+      "slug": "certificate-in-rehabilitation-therapy"
+    }
+  ],
+  "certificate-in-pathology": [
+    {
+      "title": "PG Diploma in pathology",
+      "slug": "pg-diploma-in-pathology"
+    },
+    {
+      "title": "Certificate in histopathology",
+      "slug": "certificate-in-histopathology"
+    }
+  ],
+  "certificate-in-pediatric-abdominal-ultrasound": [
+    {
+      "title": "Certificate in pediatrics",
+      "slug": "certificate-in-pediatrics"
+    },
+    {
+      "title": "PG Diploma in ultrasonography",
+      "slug": "pg-diploma-in-ultrasonography"
+    }
+  ],
+  "certificate-in-pediatric-neurology": [
+    {
+      "title": "Fellowship in pediatric neurology",
+      "slug": "fellowship-in-pediatric-neurology"
+    },
+    {
+      "title": "Certificate in Neurology",
+      "slug": "certificate-in-neurology"
+    }
+  ],
+  "certificate-in-pediatrics": [
+    {
+      "title": "Certificate in pediatric abdominal ultrasound",
+      "slug": "certificate-in-pediatric-abdominal-ultrasound"
+    },
+    {
+      "title": "PG Diploma in pediatrics medicine",
+      "slug": "pg-diploma-in-pediatrics-medicine"
+    }
+  ],
+  "certificate-in-regenerative-medicine": [
+    {
+      "title": "Fellowship in regenerative medicine",
+      "slug": "fellowship-in-regenerative-medicine"
+    },
+    {
+      "title": "PG Diploma in regenerative medicine",
+      "slug": "pg-diploma-in-regenerative-medicine"
+    }
+  ],
+  "certificate-in-rehabilitation-therapy": [
+    {
+      "title": "Certificate in pain management",
+      "slug": "certificate-in-pain-management"
+    },
+    {
+      "title": "Fellowship in musculoskeletal medicine",
+      "slug": "fellowship-in-musculoskeletal"
+    }
+  ],
+  "certificate-in-research-methodology": [
+    {
+      "title": "PG Diploma in research methodology",
+      "slug": "pg-diploma-in-research-methodology"
+    },
+    {
+      "title": "Fellowship in cancer research",
+      "slug": "fellowship-in-cancer-research"
+    }
+  ],
+  "certificate-in-rheumatology": [
+    {
+      "title": "Fellowship in rheumatology",
+      "slug": "fellowship-in-rheumatology"
+    },
+    {
+      "title": "PG Diploma in rheumatology",
+      "slug": "pg-diploma-in-rheumatology"
+    }
+  ],
+  "certificate-in-thoracic-oncology": [
+    {
+      "title": "Fellowship in thoracic oncology",
+      "slug": "fellowship-in-thoracic-oncology"
+    },
+    {
+      "title": "Certificate in oncology",
+      "slug": "certificate-in-oncology"
+    }
+  ],
+  "certificate-in-urology": [
+    {
+      "title": "PG Diploma in urology",
+      "slug": "pg-diploma-in-urology"
+    },
+    {
+      "title": "Fellowship in paediatric urology",
+      "slug": "fellowship-in-paediatric-urology"
+    }
+  ],
+  "certificate-in-vaccine-administration": [
+    {
+      "title": "Certificate in infection control and prevention",
+      "slug": "certificate-in-infection-control-and-prevention"
+    },
+    {
+      "title": "Fellowship in maternal vaccination and immunization",
+      "slug": "fellowship-in-maternal-vaccination-and-immunization"
+    }
+  ],
+  "certificate-in-vascular-color-doppler": [
+    {
+      "title": "Fellowship in radiology",
+      "slug": "fellowship-in-radiology"
+    },
+    {
+      "title": "PG Diploma in ultrasonography",
+      "slug": "pg-diploma-in-ultrasonography"
+    }
+  ]
+}

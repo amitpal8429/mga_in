@@ -1,0 +1,30 @@
+
+.related-programs {
+  margin-top: 35px;
+}
+
+.related-programs h2 {
+  margin-bottom: 20px;
+}
+
+.related-program-card {
+  display: block;
+  padding: 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.related-program-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.related-program-card h3 {
+  margin-bottom: 12px;
+}
+
+.related-program-card span {
+  color: #087bc9;
+  font-weight: 600;
+}

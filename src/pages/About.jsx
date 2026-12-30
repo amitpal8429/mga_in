@@ -4,9 +4,9 @@ import { Head } from "../components/ui";
 import useCanonical from "../hooks/useCanonical";
 
 const STATS = [
-  ["308+", "Active courses"],
-  ["203+", "Fellowships"],
-  ["41+", "Certificates"],
+  ["504+", "Active courses"],
+  ["441+", "Fellowships"],
+  ["49+", "Certificates"],
   ["64+", "PG diplomas"],
 ];
 

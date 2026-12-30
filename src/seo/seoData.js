@@ -12,6 +12,39 @@ export const SEO_DATA = {
     description: "Smile design, veneers and teeth whitening: a 12-month PG Diploma in Aesthetic Dentistry in India for dentists, CPD & ACTD accredited.",
     keywords: "pg diploma in aesthetic dentistry in India, aesthetic dentistry diploma course for dentists in India, self-paced aesthetic dentistry programme, smile design and cosmetic dentistry training, CPD accredited aesthetic dentistry diploma, aesthetic dentistry diploma course for dental professionals in India, veneers and teeth whitening course"
   },
+
+    "infection-prevention-control-healthcare": {
+    "h1": "Infection Prevention and Control: Guide for Indian Doctors",
+    "keywords": "infection prevention and control, infection control India, hand hygiene, antimicrobial resistance, healthcare associated infections, surveillance",
+    "title": "Infection Prevention and Control: Guide for Indian Doctors",
+    "canonical": "infection-prevention-control-healthcare",
+    "description": "Learn infection prevention and control for Indian doctors, covering infection risks, hand hygiene, surveillance and antimicrobial resistance in practice",
+    "image": null,
+  },
+
+
+
+  "placental-abruption-diagnosis-management": {
+    "h1": "Placental Abruption: Diagnosis, Risk Factors & Management",
+    "keywords": "Placental Abruption",
+    "title": "Placental Abruption: Diagnosis, Risk Factors & Management",
+    "canonical": "placental-abruption-diagnosis-management",
+    "description": "Understand placental abruption, its risk factors, clinical diagnosis, complications and management approaches for medical professionals in India.",
+    "image": null,
+  },
+
+  "febrile-neutropenia-cancer-management-guide": {
+    "h1": "Febrile Neutropenia in Cancer Patients: A Clinical Guide",
+    "keywords": "Febrile Neutropenia",
+    "title": "Febrile Neutropenia in Cancer Patients: A Clinical Guide",
+    "canonical": "febrile-neutropenia-cancer-management-guide",
+    "description": "Explore how doctors assess and manage febrile neutropenia in cancer patients, from diagnostic criteria and risk scores to antibiotic therapy and prevention.",
+    "image": null,
+  },
+
+
+
+
   "pg-diploma-in-alternative-medicine": {
     title: "PG Diploma in Alternative Medicine in India for Doctors",
     description: "Holistic and conventional care combined in this 12-month PG Diploma in Alternative Medicine in India, CPD & ACTD accredited, for doctors.",

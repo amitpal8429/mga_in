@@ -1,14 +1,13 @@
-
 import { useState, useEffect } from "react";
 import LeadForm from "./LeadForm";
 
 // Offer image
 const OFFER_IMAGE_URL =
-  "https://medicalglobalacademy.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-2.11.39-PM.jpeg";
+  "https://medicalglobalacademy.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.56.26-PM.jpeg";
 
-// Fixed offer expiry: 26 December 2026, 12:00 AM IST
+// Offer 31 December 2026 ki raat 12 baje (IST) khatam hoga
 const OFFER_END_DATE = new Date(
-  "2026-12-26T00:00:00+05:30"
+  "2027-01-01T00:00:00+05:30"
 ).getTime();
 
 // Calculate remaining time
@@ -173,6 +172,7 @@ export default function OfferPopup() {
           </p>
 
           <button
+            type="button"
             className="claim-btn"
             onClick={() => setShowForm(true)}
           >
