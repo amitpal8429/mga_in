@@ -23,6 +23,16 @@ export const SEO_DATA = {
   },
 
 
+    "clinical-features-of-leprosy": {
+    "h1": "Clinical Features of Leprosy in India: Symptoms & Treatment",
+    "keywords": "Clinical Features of Leprosy",
+    "title": "Clinical Features of Leprosy in India: Symptoms & Treatment",
+    "canonical": "clinical-features-of-leprosy",
+    "description": "Explore the clinical features of leprosy, including early symptoms, skin lesions, nerve involvement, diagnosis and treatment guidelines in India.",
+    "image": null,
+  },
+
+
 
   "placental-abruption-diagnosis-management": {
     "h1": "Placental Abruption: Diagnosis, Risk Factors & Management",

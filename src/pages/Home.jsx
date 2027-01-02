@@ -77,8 +77,8 @@ export default function Home() {
         <div className="wrap hg">
           <div>
             <span className="pill">CPD and ACTD aligned certification</span>
-            <h1>Advance your clinical career with programs built for doctors.</h1>
-            <p>Fellowships, PG diplomas and certificates delivered online by practising specialists.</p>
+            <h1>Medical courses in India for doctors.</h1>
+            <p>Advanced medical courses across various specialties, offered online through fellowship, PG diploma and certificate programmes.</p>
             <div className="row">
               <Link className="btn" to="/courses">Explore programs</Link>
             </div>
@@ -143,7 +143,7 @@ export default function Home() {
 
       <section className="wrap sec">
         <div className="sec-top">
-          <h2 className="h2">Choose your level</h2>
+          <h2 className="h2">Explore advanced medical learning across three tracks, with one standard of teaching</h2>
           <p>Three tracks, one standard of teaching.</p>
         </div>
         <div className="tiles">
@@ -225,7 +225,7 @@ export default function Home() {
 
       <section className="wrap sec why">
         <div>
-          <h2 className="h2">Why doctors choose MGA</h2>
+          <h2 className="h2">Medical specialization courses designed to support doctors in advancing their clinical expertise.</h2>
           <p className="lead">Professional skill-development programs, designed to fit around patient care.</p>
           <Link className="btn" to="/about">About the academy</Link>
         </div>
